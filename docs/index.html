@@ -859,7 +859,7 @@
             })
             .then(data => {
                 if(data.tag_name) { document.getElementById('app-version').textContent = data.tag_name; }
-                if(data.assets && data.assets.length > 0) { document.getElementById('download-link').href = data.assets[0].browser_download_url; }
+                if(data.assets && data.assets.length > 0) { const exeAsset = data.assets.find(a => a.name && a.name.toLowerCase().endsWith('.exe')) || data.assets[0]; document.getElementById('download-link').href = exeAsset.browser_download_url; }
             })
             .catch(error => { console.log('Automatyczne pobieranie wyłączone lub błąd API:', error); });
 
