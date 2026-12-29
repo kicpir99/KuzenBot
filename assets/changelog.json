@@ -2,109 +2,109 @@
   "1.2.1": {
     "en": {
       "title": "What's new in v1.2.1",
-      "subtitle": "A few fixes to make the overlay behave better between matches.",
+      "subtitle": "Fresh builds, missing gods back on the roster, and a smoother overlay.",
       "items": [
-        "No more Windows admin popup when you launch KuzenBot. Hotkeys now use native Windows shortcuts, so the app runs as a normal user.",
-        "Opening a build for a god you haven't checked yet no longer freezes the window for a couple seconds. Ability and item icons load in the background while a soft pulse holds their spot.",
-        "Fixed Maman Brigitte's missing portrait. The app now grabs exact portrait paths straight from SmiteSource, so future god releases won't show up blank.",
-        "Item icons and starter upgrades now sync automatically from SmiteSource, so newly added items show up right away.",
-        "Fixed an error where the built-in updater could fail to start the installer on Windows, and added a file hash check before installing."
+        "All recent gods and fresh builds are back. After recent SmiteSource changes broke syncing for a while, missing gods like Heimdallr, Kumbhakarna, and Maman Brigitte now show up properly with their portraits, builds, swaps, and ability order.",
+        "No more Windows admin prompt every time you open KuzenBot. The overlay now runs as a normal app, and global hotkeys still work in-game.",
+        "Fixed a freeze where the overlay could lock up for a few seconds while loading certain screens or icons. Missing icons now load in the background with a pulsing placeholder.",
+        "Items, starter upgrades, and their icons now stay up to date with SmiteSource automatically, so newly added gear shows up properly.",
+        "Fixed a bug where the built-in updater could fail to launch the installer on Windows, and made the build server much more stable so loading doesn't randomly cut out."
       ],
       "cta": "Got it"
     },
     "pl": {
       "title": "Co nowego w v1.2.1",
-      "subtitle": "Kilka poprawek, żeby nakładka działała sprawniej między meczami.",
+      "subtitle": "Aktualne buildy, brakujący nowi bogowie i płynniejsze działanie nakładki.",
       "items": [
-        "Koniec z wyskakiwaniem okienka Administratora przy starcie. Skróty klawiszowe działają teraz przez natywne Windowsowe API, więc aplikacja odpala się jak zwykły program.",
-        "Wejście w build nowej postaci nie zacina już okna na kilka sekund. Ikony umiejętności i przedmiotów doczytują się w tle, a zanim się pojawią, w ich miejscu pulsuje pusty kafelek.",
-        "Naprawiony brakujący awatar Maman Brigitte. Aplikacja pobiera teraz dokładne ścieżki portretów prosto ze SmiteSource, więc przy kolejnych nowych bogach nie powinno być już pustych kółek.",
-        "Baza przedmiotów i ulepszeń starterów synchronizuje się teraz sama ze SmiteSource, dzięki czemu nowe itemy wskakują z automatu.",
-        "Poprawione uruchamianie instalatora przy auto-aktualizacji na Windowsie oraz dodana weryfikacja sumy kontrolnej pliku przed instalacją."
+        "Wrócili brakujący nowi bogowie i świeże buildy. Po zmianach na SmiteSource pobieranie danych przez pewien czas szwankowało, ale teraz nowsze postacie, jak Heimdallr, Kumbhakarna czy Maman Brigitte, znowu normalnie się wczytują razem z awatarami i aktualnymi buildami.",
+        "Koniec z wyskakiwaniem okienka Administratora Windows przy każdym uruchomieniu. Aplikacja odpala się jak zwykły program, a skróty klawiszowe w grze dalej normalnie działają.",
+        "Naprawiony problem z chwilowym zacinaniem się aplikacji przy ładowaniu niektórych widoków i elementów. Brakujące ikony doczytują się teraz w tle, a na czas ładowania pulsuje w ich miejscu pusty kafelek.",
+        "Zaktualizowana baza przedmiotów, starterów i ich ikon. Nowe itemy synchronizują się teraz na bieżąco ze SmiteSource, więc nie powinno już brakować obrazków.",
+        "Poprawione działanie auto-updatera, który potrafił się wysypać przy starcie instalatora na Windowsie, plus poprawiona stabilność serwera, z którego nakładka pobiera buildy."
       ],
       "cta": "Lecimy"
     },
     "fr": {
       "title": "Nouveautés de la v1.2.1",
-      "subtitle": "Quelques correctifs pour que l'overlay tourne plus proprement entre les parties.",
+      "subtitle": "Builds à jour, dieux manquants de retour et overlay plus fluide.",
       "items": [
-        "Fini la fenêtre administrateur Windows au lancement. Les raccourcis utilisent maintenant l'API native de Windows, donc l'appli tourne avec un compte normal.",
-        "Ouvrir le build d'un nouveau dieu ne fige plus la fenêtre pendant quelques secondes. Les icônes de compétences et d'objets chargent en arrière-plan pendant qu'un bloc animé garde leur place.",
-        "Le portrait manquant de Maman Brigitte est corrigé. L'appli récupère désormais les chemins exacts des portraits sur SmiteSource pour éviter les cases vides sur les prochains dieux.",
-        "La liste d'objets et les évolutions de starters se synchronisent automatiquement avec SmiteSource, donc les nouveaux objets apparaissent tout seuls.",
-        "Correction d'un souci qui pouvait empêcher le lanceur de mise à jour de démarrer sur Windows, avec vérification du fichier avant installation."
+        "Les derniers dieux et les builds récents sont de retour. Après des changements sur SmiteSource qui avaient cassé la synchronisation, les dieux comme Heimdallr, Kumbhakarna et Maman Brigitte s'affichent de nouveau avec leurs portraits et leurs builds à jour.",
+        "Fini la demande de droits administrateur Windows à chaque lancement. L'overlay tourne comme une appli normale et les raccourcis clavier continuent de fonctionner en jeu.",
+        "Correction d'un souci qui pouvait figer la fenêtre quelques secondes lors du chargement de certains écrans ou icônes. Les icônes manquantes chargent maintenant en arrière-plan avec un bloc animé.",
+        "Les objets, les évolutions de starters et leurs icônes se synchronisent automatiquement avec SmiteSource pour que les nouveaux objets apparaissent correctement.",
+        "Correction d'un bug qui pouvait empêcher le lanceur de mise à jour de démarrer sur Windows, et serveur de builds rendu plus stable pour éviter les coupures."
       ],
       "cta": "C'est bon"
     },
     "de": {
       "title": "Neu in v1.2.1",
-      "subtitle": "Ein paar Fixes, damit das Overlay zwischen den Runden runder läuft.",
+      "subtitle": "Frische Builds, fehlende Götter wieder da und ein runderes Overlay.",
       "items": [
-        "Keine Windows-Admin-Abfrage mehr beim Start. Die Hotkeys laufen jetzt über die native Windows-API, sodass die App ganz normal startet.",
-        "Wenn du zum ersten Mal ein Build für einen neuen Gott öffnest, hängt das Fenster nicht mehr ein paar Sekunden fest. Fähigkeits- und Item-Icons laden im Hintergrund, während ein pulsierender Platzhalter den Slot freihält.",
-        "Das fehlende Porträt von Maman Brigitte ist wieder da. Die App holt sich die genauen Bildpfade direkt von SmiteSource, damit künftige Götter nicht leer bleiben.",
-        "Items und Starter-Upgrades synchronisieren sich jetzt automatisch mit SmiteSource, sodass neue Gegenstände direkt auftauchen.",
-        "Ein Fehler beim Starten des Installers über den Auto-Updater unter Windows wurde behoben, und die Datei wird vor dem Installieren per Hash geprüft."
+        "Die neuesten Götter und aktuellen Builds sind wieder da. Nachdem Änderungen bei SmiteSource den Abruf eine Zeit lang gestört hatten, laden Götter wie Heimdallr, Kumbhakarna und Maman Brigitte jetzt wieder samt Porträts und aktuellen Builds.",
+        "Keine Windows-Admin-Abfrage mehr bei jedem Start. Das Overlay läuft jetzt als normales Programm und die Hotkeys funktionieren im Spiel wie gewohnt.",
+        "Ein Problem wurde behoben, bei dem das Fenster beim Laden bestimmter Ansichten oder Icons kurz hängen blieb. Fehlende Icons laden jetzt im Hintergrund mit einem pulsierenden Platzhalter.",
+        "Items, Starter-Upgrades und ihre Icons halten sich jetzt automatisch mit SmiteSource aktuell, sodass neue Gegenstände direkt richtig angezeigt werden.",
+        "Ein Fehler beim Starten des Installers über den Auto-Updater unter Windows wurde behoben, außerdem läuft der Build-Server jetzt deutlich stabiler."
       ],
       "cta": "Alles klar"
     },
     "es": {
       "title": "Novedades en v1.2.1",
-      "subtitle": "Varios arreglos para que el overlay vaya más fino entre partidas.",
+      "subtitle": "Builds al día, los dioses nuevos de vuelta y un overlay más fluido.",
       "items": [
-        "Se acabó el aviso de administrador de Windows al abrir la app. Los atajos usan ahora la API nativa de Windows y el programa arranca como usuario normal.",
-        "Abrir la build de un dios nuevo ya no congela la ventana un par de segundos. Los iconos de habilidades y objetos cargan en segundo plano con un recuadro animado mientras llegan.",
-        "Arreglado el retrato que faltaba de Maman Brigitte. Ahora la app toma las rutas exactas de los retratos desde SmiteSource para que los próximos dioses no salgan en blanco.",
-        "La lista de objetos y mejoras de iniciales se sincroniza sola con SmiteSource, así que los objetos nuevos aparecen sin hacer nada.",
-        "Corregido un fallo al lanzar el instalador desde el actualizador en Windows y añadida la comprobación del archivo antes de instalar."
+        "Vuelven los dioses recientes y las builds actualizadas. Tras cambios en SmiteSource que habían roto la carga durante un tiempo, dioses como Heimdallr, Kumbhakarna y Maman Brigitte ya aparecen con sus retratos y builds al día.",
+        "Se acabó el aviso de administrador de Windows cada vez que abres la app. El overlay corre como un programa normal y los atajos siguen funcionando en partida.",
+        "Arreglado un fallo que congelaba la ventana unos segundos al cargar ciertas pantallas o iconos. Los iconos que faltan cargan ahora en segundo plano con un recuadro animado.",
+        "La lista de objetos, mejoras de iniciales y sus iconos se sincroniza sola con SmiteSource, así que los objetos nuevos salen bien desde el principio.",
+        "Corregido un error que impedía abrir el instalador desde el actualizador en Windows y mejorada la estabilidad del servidor de builds para evitar caídas."
       ],
       "cta": "Listo"
     },
     "ru": {
       "title": "Что нового в v1.2.1",
-      "subtitle": "Несколько фиксов, чтобы оверлей работал спокойнее между матчами.",
+      "subtitle": "Свежие билды, пропавшие новые боги на месте и меньше подвисаний.",
       "items": [
-        "Окно запроса прав администратора Windows при запуске больше не вылезает. Горячие клавиши переведены на нативный Windows API, приложение запускается как обычная программа.",
-        "Открытие билда нового бога больше не подвешивает окно на пару секунд. Иконки способностей и предметов подгружаются в фоне, пока на их месте мигает заглушка.",
-        "Починен пропавший портрет Маман Брижитт. Теперь пути к иконкам берутся напрямую со SmiteSource, так что у новых богов не будет пустых слотов.",
-        "База предметов и апгрейдов стартеров сама синхронизируется со SmiteSource, поэтому свежие предметы подтягиваются сразу.",
-        "Исправлена ошибка запуска установщика из встроенного апдейтера на Windows и добавлена проверка контрольной суммы файла перед установкой."
+        "Новые боги и актуальные билды снова на месте. После изменений на SmiteSource загрузка какое-то время сбоила, но теперь Heimdallr, Kumbhakarna, Maman Brigitte и другие боги нормально отображаются вместе с портретами и свежими сборками.",
+        "Запрос прав администратора Windows при каждом запуске больше не выскакивает. Оверлей работает как обычная программа, а горячие клавиши в игре по-прежнему активны.",
+        "Исправлено подвисание окна на пару секунд при загрузке отдельных экранов и элементов. Недостающие иконки теперь подгружаются в фоне с мигающей заглушкой.",
+        "База предметов, стартеров и их иконок теперь сама обновляется со SmiteSource, так что новые предметы отображаются сразу.",
+        "Починен запуск установщика через встроенный апдейтер на Windows, а сервер с билдами стал работать заметно стабильнее без внезапных сбоев."
       ],
       "cta": "Понятно"
     },
     "uk": {
       "title": "Що нового у v1.2.1",
-      "subtitle": "Кілька виправлень, щоб оверлей працював плавніше між матчами.",
+      "subtitle": "Свіжі білди, нові боги на місці та плавніша робота оверлею.",
       "items": [
-        "Вікно запиту прав адміністратора Windows під час запуску більше не з'являється. Гарячі клавіші працюють через нативний Windows API, тож програма стартує як звичайна.",
-        "Відкриття білда нового бога більше не підвішує вікно на кілька секунд. Іконки здібностей і предметів підвантажуються у фоні, поки на їхньому місці пульсує заглушка.",
-        "Виправлено відсутній портрет Маман Бріжитт. Тепер точні шляхи до портретів беруться напряму зі SmiteSource, щоб у наступних богів не було порожніх іконок.",
-        "База предметів і апгрейдів стартерів тепер синхронізується зі SmiteSource сама, тому нові предмети з'являються одразу.",
-        "Виправлено помилку запуску інсталятора з автооновлення на Windows та додано перевірку хешу файлу перед встановленням."
+        "Нові боги та актуальні білди знову завантажуються. Після змін на SmiteSource оновлення даних певний час не працювало, але тепер Heimdallr, Kumbhakarna, Maman Brigitte та інші боги відображаються разом із портретами й свіжими збірками.",
+        "Вікно запиту прав адміністратора Windows більше не з'являється під час кожного запуску. Оверлей працює як звичайна програма, а гарячі клавіші в грі працюють як і раніше.",
+        "Виправлено підвисання вікна на кілька секунд під час завантаження окремих екранів і елементів. Відсутні іконки тепер підвантажуються у фоні з пульсуючою заглушкою.",
+        "База предметів, стартерів та їхніх іконок автоматично синхронізується зі SmiteSource, тож нові предмети відображаються без пропусків.",
+        "Виправлено збій запуску інсталятора через автооновлення на Windows і підвищено стабільність сервера, з якого завантажуються білди."
       ],
       "cta": "Зрозуміло"
     },
     "pt": {
       "title": "Novidades da v1.2.1",
-      "subtitle": "Alguns ajustes para o overlay rodar mais liso entre as partidas.",
+      "subtitle": "Builds em dia, deuses novos de volta e overlay mais fluido.",
       "items": [
-        "Sem mais aviso de administrador do Windows ao abrir o app. Os atalhos agora usam a API nativa do Windows, então o programa roda como usuário comum.",
-        "Abrir a build de um deus novo não trava mais a janela por alguns segundos. Os ícones de habilidades e itens carregam em segundo plano enquanto um bloco animado ocupa o espaço.",
-        "Corrigido o retrato faltando da Maman Brigitte. Agora o app pega o caminho exato dos retratos direto do SmiteSource para evitar espaços vazios nos próximos deuses.",
-        "A lista de itens e upgrades de iniciais sincroniza sozinha com o SmiteSource, então itens novos aparecem automaticamente.",
-        "Corrigido um erro que impedia o instalador do atualizador de abrir no Windows e adicionada a checagem de hash do arquivo antes de instalar."
+        "Os deuses recentes e as builds atualizadas voltaram. Depois de mudanças no SmiteSource que quebraram o carregamento por um tempo, deuses como Heimdallr, Kumbhakarna e Maman Brigitte agora aparecem normalmente com retratos e builds em dia.",
+        "Sem mais aviso de administrador do Windows toda vez que você abre o app. O overlay roda como um programa normal e os atalhos continuam funcionando no jogo.",
+        "Corrigido um travamento de alguns segundos ao carregar certas telas ou ícones. Os ícones que faltam agora carregam em segundo plano com um bloco animado.",
+        "Os itens, upgrades de iniciais e seus ícones agora sincronizam automaticamente com o SmiteSource, então itens novos aparecem certinho.",
+        "Corrigido um bug que impedia o instalador do atualizador de abrir no Windows e melhorada a estabilidade do servidor de builds para evitar quedas."
       ],
       "cta": "Beleza"
     },
     "zh": {
       "title": "v1.2.1 更新内容",
-      "subtitle": "几项小修复，让对局间隙查出装更顺手。",
+      "subtitle": "最新出装已恢复，缺失的新神明已补全，界面更顺畅。",
       "items": [
-        "启动时不再弹出 Windows 管理员权限提示。快捷键已改用系统原生接口，普通用户权限就能直接运行。",
-        "点开新神明的出装不再卡住两三秒。技能和装备图标会在后台加载，加载期间用脉冲占位框过渡。",
-        "修复了布里吉特夫人头像缺失的问题。现在直接从 SmiteSource 获取准确的头像路径，后续新神明不会再空白。",
-        "装备和出门装升级数据改为自动从 SmiteSource 同步，新装备会直接显示。",
-        "修复了 Windows 下内置更新器启动安装包可能失败的问题，并在安装前增加了文件哈希校验。"
+        "近期新神明和最新出装都已恢复正常。此前 SmiteSource 改版导致数据同步中断了一段时间，现在海姆达尔、库姆巴卡纳和布里吉特夫人等神明以及对应头像和最新出装都能正常加载。",
+        "每次启动不再弹出 Windows 管理员权限提示。程序现在以普通权限运行，游戏内的全局快捷键照常可用。",
+        "修复了加载部分页面或图标时窗口可能卡顿几秒的问题。缺失的图标会改为后台加载，并用脉冲占位框过渡。",
+        "装备、出门装升级和图标现在会自动与 SmiteSource 同步，新装备会直接正常显示。",
+        "修复了 Windows 下内置更新器无法启动安装包的问题，并提升了出装服务器的稳定性，减少加载中断。"
       ],
       "cta": "知道了"
     }
