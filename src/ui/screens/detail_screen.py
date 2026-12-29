@@ -1,13 +1,47 @@
 """Detail Screen — full build breakdown (items, swaps, ability grid)."""
 
 import os
-from PyQt6.QtCore import Qt
+from PyQt6.QtCore import Qt, QThread, pyqtSignal
 from PyQt6.QtGui import QPixmap
 from PyQt6.QtWidgets import (QWidget, QVBoxLayout, QHBoxLayout, QLabel,
                              QFrame, QScrollArea, QGridLayout)
 
-from ui.components.skeleton import QSkeleton, clear_layout
+from ui.components.skeleton import QSkeleton, clear_layout, start_icon_pulse, stop_icon_pulse
 from core.translations import _t
+
+
+class AsyncAbilityIconDownloader(QThread):
+    """Downloads a god ability icon off the Qt main thread."""
+    icon_ready = pyqtSignal(str, str)
+
+    def __init__(self, img_rel: str, target_path: str):
+        super().__init__()
+        self.img_rel = img_rel
+        self.target_path = target_path
+
+    def run(self):
+        try:
+            import requests
+            os.makedirs(os.path.dirname(self.target_path), exist_ok=True)
+            clean_img = self.img_rel.lstrip("/")
+            url = f"https://cdn.smitesource.com/cdn-cgi/image/width=128,format=auto,quality=75/{clean_img}"
+            headers = {
+                "User-Agent": (
+                    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+                )
+            }
+            resp = requests.get(url, headers=headers, timeout=4)
+            if resp.status_code == 200 and len(resp.content) > 100:
+                tmp = self.target_path + ".tmp"
+                with open(tmp, "wb") as f:
+                    f.write(resp.content)
+                os.replace(tmp, self.target_path)
+                self.icon_ready.emit(self.img_rel, self.target_path)
+                return
+        except Exception:
+            pass
+        self.icon_ready.emit(self.img_rel, "")
 
 
 class DetailScreen(QWidget):
@@ -17,6 +51,9 @@ class DetailScreen(QWidget):
         super().__init__(parent)
         self._icon_factory = icon_factory
         self._tooltip_filter = tooltip_filter
+        self._ability_workers = set()
+        self._pending_ability_waiters = {}
+        self._failed_ability_icons = set()
         self._build_ui()
 
     # ------------------------------------------------------------------ UI
@@ -414,6 +451,7 @@ class DetailScreen(QWidget):
             local_path = info.get("local_path", "")
             img_rel = info.get("img", "")
             resolved_path = ""
+            cache_ab_target = ""
             if local_path and os.path.exists(local_path):
                 resolved_path = local_path
             elif local_path or img_rel:
@@ -421,24 +459,11 @@ class DetailScreen(QWidget):
                 cand1 = os.path.join("assets", "abilities", fname)
                 appdata_dir = os.environ.get("LOCALAPPDATA", os.path.expanduser("~"))
                 cache_ab_dir = os.path.join(appdata_dir, "KuzenBot", "cache", "abilities")
-                cand2 = os.path.join(cache_ab_dir, fname)
+                cache_ab_target = os.path.join(cache_ab_dir, fname)
                 if os.path.exists(cand1):
                     resolved_path = cand1
-                elif os.path.exists(cand2):
-                    resolved_path = cand2
-                elif img_rel:
-                    try:
-                        import requests
-                        os.makedirs(cache_ab_dir, exist_ok=True)
-                        clean_img = img_rel.lstrip("/")
-                        url = f"https://cdn.smitesource.com/cdn-cgi/image/width=128,format=auto,quality=75/{clean_img}"
-                        resp = requests.get(url, timeout=4)
-                        if resp.status_code == 200:
-                            with open(cand2, "wb") as f:
-                                f.write(resp.content)
-                            resolved_path = cand2
-                    except Exception:
-                        pass
+                elif os.path.exists(cache_ab_target):
+                    resolved_path = cache_ab_target
 
             loaded = False
             if resolved_path and os.path.exists(resolved_path):
@@ -453,14 +478,28 @@ class DetailScreen(QWidget):
                         "border: 1px solid #475569; border-radius: 4px;"
                     )
                     loaded = True
-                    
+
             if not loaded:
-                icon.setText("?")
-                icon.setAlignment(Qt.AlignmentFlag.AlignCenter)
-                icon.setStyleSheet(
-                    "background: #1e293b; border: 1px solid #334155; border-radius: 4px;"
-                    "color: #C5A059; font-weight: bold; font-size: 14px;"
-                )
+                if img_rel and cache_ab_target and img_rel not in self._failed_ability_icons:
+                    start_icon_pulse(icon, radius=4)
+                    if img_rel in self._pending_ability_waiters:
+                        self._pending_ability_waiters[img_rel].append(icon)
+                    else:
+                        self._pending_ability_waiters[img_rel] = [icon]
+                        worker = AsyncAbilityIconDownloader(img_rel, cache_ab_target)
+                        self._ability_workers.add(worker)
+                        worker.icon_ready.connect(self._on_ability_icon_ready)
+                        worker.finished.connect(
+                            lambda w=worker: self._ability_workers.discard(w)
+                        )
+                        worker.start()
+                else:
+                    icon.setText("?")
+                    icon.setAlignment(Qt.AlignmentFlag.AlignCenter)
+                    icon.setStyleSheet(
+                        "background: #1e293b; border: 1px solid #334155; border-radius: 4px;"
+                        "color: #C5A059; font-weight: bold; font-size: 14px;"
+                    )
                 
             al.addWidget(icon)
 
@@ -501,3 +540,41 @@ class DetailScreen(QWidget):
                                Qt.AlignmentFlag.AlignVCenter)
 
         self._detail_layout.addWidget(container)
+
+    def _on_ability_icon_ready(self, img_rel: str, path: str):
+        waiters = self._pending_ability_waiters.pop(img_rel, [])
+        valid = bool(path and os.path.exists(path))
+        pix = QPixmap(path) if valid else QPixmap()
+        if not valid or pix.isNull():
+            self._failed_ability_icons.add(img_rel)
+            valid = False
+
+        scaled_pix = (
+            pix.scaled(
+                32, 32,
+                Qt.AspectRatioMode.KeepAspectRatio,
+                Qt.TransformationMode.SmoothTransformation,
+            )
+            if valid else None
+        )
+
+        for w_icon in waiters:
+            try:
+                w_icon.objectName()
+            except RuntimeError:
+                continue
+
+            stop_icon_pulse(w_icon)
+            if valid and scaled_pix is not None:
+                w_icon.setText("")
+                w_icon.setStyleSheet(
+                    "border: 1px solid #475569; border-radius: 4px;"
+                )
+                w_icon.setPixmap(scaled_pix)
+            else:
+                w_icon.setText("?")
+                w_icon.setAlignment(Qt.AlignmentFlag.AlignCenter)
+                w_icon.setStyleSheet(
+                    "background: #1e293b; border: 1px solid #334155; border-radius: 4px;"
+                    "color: #C5A059; font-weight: bold; font-size: 14px;"
+                )

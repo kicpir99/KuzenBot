@@ -17,7 +17,7 @@ from PyQt6.QtWidgets import (QMainWindow, QLabel, QVBoxLayout, QHBoxLayout,
                              QSizePolicy, QApplication)
 
 from ui.styles import get_stylesheet
-from ui.components.skeleton import clear_layout
+from ui.components.skeleton import clear_layout, start_icon_pulse, stop_icon_pulse
 from ui.screens.home_screen import HomeScreen
 from ui.screens.search_screen import SearchScreen
 from ui.screens.list_screen import ListScreen
@@ -1561,16 +1561,7 @@ class SmiteOverlay(QMainWindow):
         elif norm_name in self._failed_icons:
             self._style_missing_icon(icon, name, size)
         else:
-            icon.setText("⏳")
-            icon.setAlignment(Qt.AlignmentFlag.AlignCenter)
-            icon.setStyleSheet(f"""
-                background-color: #1e293b;
-                border: 1px solid #334155;
-                border-radius: 4px;
-                color: #94a3b8;
-                font-size: {int(size * 0.4)}px;
-                font-weight: bold;
-            """)
+            start_icon_pulse(icon, radius=4)
             
             if norm_name in self._pending_icon_waiters:
                 self._pending_icon_waiters[norm_name].append((icon, size))
@@ -1598,6 +1589,8 @@ class SmiteOverlay(QMainWindow):
                 w_icon.objectName()
             except RuntimeError:
                 continue
+
+            stop_icon_pulse(w_icon)
 
             if path and os.path.exists(path):
                 cache_key = (name, w_size)
