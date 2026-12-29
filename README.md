@@ -22,7 +22,7 @@
     <a href="https://kicpir99.github.io/KuzenBot/">🌐 Visit official website (Download)</a>
   </h3>
 
-  <i>A lightweight, undetectable overlay for Smite 2 players that delivers the best builds straight to your screen without minimizing the game.</i>
+  <i>A lightweight, external Windows overlay for Smite 2 players that delivers the best builds straight to your screen without minimizing the game.</i>
 
 </div>
 
@@ -64,8 +64,15 @@ If you want to run the project from the source:
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/kicpir99/KuzenBot.git](https://github.com/kicpir99/KuzenBot.git)
+   git clone https://github.com/kicpir99/KuzenBot.git
    cd KuzenBot
+   ```
+
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
+Details about what gets signed, our GitHub Actions build pipeline, team roles, and release verification are documented in our [Code signing policy](CODE_SIGNING_POLICY.md).
 
 ---
 
@@ -92,7 +99,7 @@ If you want to run the project from the source:
     <a href="https://kicpir99.github.io/KuzenBot/">🌐 Odwiedź oficjalną stronę (Pobierz)</a>
   </h3>
 
-  <i>Lekka, niewykrywalna nakładka (overlay) dla graczy Smite 2, która dostarcza najlepsze buildy prosto na Twój ekran, bez minimalizowania gry.</i>
+  <i>Lekka, zewnętrzna nakładka (overlay) dla graczy Smite 2, która dostarcza najlepsze buildy prosto na Twój ekran, bez minimalizowania gry.</i>
 
 </div>
 
@@ -138,5 +145,12 @@ Aplikacja została zbudowana na otwartym kodzie źródłowym, co gwarantuje peł
 
 1. Sklonuj repozytorium:
 ```bash
-   git clone [https://github.com/kicpir99/KuzenBot.git](https://github.com/kicpir99/KuzenBot.git)
+   git clone https://github.com/kicpir99/KuzenBot.git
    cd KuzenBot
+```
+
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
+
+Szczegóły podpisywania wydań oraz procesu budowania znajdują się w dokumencie [Code signing policy](CODE_SIGNING_POLICY.md).
