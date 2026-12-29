@@ -18,6 +18,7 @@ from PyQt6.QtWidgets import (QMainWindow, QLabel, QVBoxLayout, QHBoxLayout,
 
 from ui.styles import get_stylesheet
 from ui.components.skeleton import clear_layout, start_icon_pulse, stop_icon_pulse
+from ui.components.whats_new import WhatsNewOverlay, load_changelog_entry
 from ui.screens.home_screen import HomeScreen
 from ui.screens.search_screen import SearchScreen
 from ui.screens.list_screen import ListScreen
@@ -62,6 +63,8 @@ class SmiteOverlay(QMainWindow):
     update_accepted = pyqtSignal()
     returned_to_auto_wait = pyqtSignal()
     position_changed = pyqtSignal(int, int)
+    window_shown = pyqtSignal()
+    whats_new_dismissed = pyqtSignal()
 
     # ---- Constants ----
     EXPANDED_SIZE = (600, 840)
@@ -150,6 +153,7 @@ class SmiteOverlay(QMainWindow):
             # Opóźniamy animację o 10ms. Daje to menedżerowi okien Windows 
             # czas na wyrenderowanie niewidzialnej klatki, eliminując mruganie.
             QTimer.singleShot(10, self.animate_window_fade_in)
+            self.window_shown.emit()
     # ----------------------------------
 
     def resizeEvent(self, event):
@@ -160,6 +164,8 @@ class SmiteOverlay(QMainWindow):
             # Ustawiamy pozycję: od prawej i od dołu odejmujemy po 22 piksele, 
             # by dioda nie stykała się z samą krawędzią ramki.
             self.status_diode.move(10, self.height() - 22)
+        if hasattr(self, 'whats_new_overlay') and hasattr(self, 'container'):
+            self.whats_new_overlay.setGeometry(self.container.rect())
 
     def hideEvent(self, event):
         """Ensures floating tooltip is hidden whenever the overlay hides."""
@@ -176,6 +182,8 @@ class SmiteOverlay(QMainWindow):
         else:
             print("🔓 Overlay unlocked (clickable)")
         self._apply_win32_lock_styles()
+        if not self._is_locked:
+            self.window_shown.emit()
 
     def _apply_win32_lock_styles(self):
         import ctypes
@@ -225,6 +233,10 @@ class SmiteOverlay(QMainWindow):
         self._build_pages()
         self._build_mini_bar()
         self._build_tooltip()
+
+        self.whats_new_overlay = WhatsNewOverlay(self.container)
+        self.whats_new_overlay.hide()
+        self.whats_new_overlay.dismissed.connect(self.whats_new_dismissed.emit)
 
         # --- NOWOŚĆ: Pływająca dioda w prawym dolnym rogu ---
         self.status_diode = QLabel(self) # Rodzic 'self' odkleja element od gridów/layoutów
@@ -746,6 +758,8 @@ class SmiteOverlay(QMainWindow):
             self.main_vbox.setContentsMargins(15, 12, 15, 15)
         else:
             self.main_vbox.setContentsMargins(12, 8, 10, 10)
+            if hasattr(self, 'whats_new_overlay') and self.whats_new_overlay.isVisible():
+                self.whats_new_overlay.hide()
 
         # Przełączamy ekran - layout spróbuje skoczyć, ale zablokowaliśmy go w kroku 2!
         self.navigate_to(self._current_page, save_history=False, force=True)
@@ -796,6 +810,25 @@ class SmiteOverlay(QMainWindow):
         self.setFixedSize(w, h)
         self.setMinimumSize(w, h)
         self.setMaximumSize(w, h)
+        if hasattr(self, 'whats_new_overlay') and hasattr(self, 'container'):
+            self.whats_new_overlay.setGeometry(self.container.rect())
+        if self.is_expanded:
+            QTimer.singleShot(50, self.window_shown.emit)
+
+    def show_whats_new(self, version: str, lang: str = "en") -> bool:
+        """Displays the localized What's New card inside the overlay container."""
+        entry = load_changelog_entry(version, lang)
+        if not entry or not hasattr(self, 'whats_new_overlay'):
+            return False
+        cfg = getattr(self, '_config', {}) or {}
+        theme = cfg.get("theme", "gold")
+        font = cfg.get("font", "standard")
+        self.whats_new_overlay.set_content(version, entry)
+        self.whats_new_overlay.apply_theme(theme, font)
+        self.whats_new_overlay.setGeometry(self.container.rect())
+        self.whats_new_overlay.raise_()
+        self.whats_new_overlay.show()
+        return True
 
     def _apply_fixed_size(self):
         w, h = self.EXPANDED_SIZE if self.is_expanded else self.MINI_SIZE
@@ -807,6 +840,8 @@ class SmiteOverlay(QMainWindow):
             self.main_vbox.setContentsMargins(15, 12, 15, 15)
         else:
             self.main_vbox.setContentsMargins(12, 8, 10, 10)
+            if hasattr(self, 'whats_new_overlay') and self.whats_new_overlay.isVisible():
+                self.whats_new_overlay.hide()
 
     # ============================================================ SETTINGS
     def _on_settings_clicked(self):
@@ -1749,6 +1784,10 @@ class SmiteOverlay(QMainWindow):
     # ============================================================ DRAGGING
     def keyPressEvent(self, event):
         if event.key() == Qt.Key.Key_Escape:
+            if hasattr(self, 'whats_new_overlay') and self.whats_new_overlay.isVisible():
+                self.whats_new_overlay.dismiss()
+                event.accept()
+                return
             if self.pages.currentIndex() in (PAGE_SEARCH, PAGE_DETAIL):
                 self.go_back()
                 event.accept()

@@ -76,6 +76,7 @@ setup_logging()
 
 from core.hotkeys import HotkeyListener
 from ui.overlay import SmiteOverlay
+from ui.components.whats_new import load_changelog_entry
 from ui.settings_dialog import SettingsDialog
 from core.scanner import GameScanner
 from data.models import GodData, SmiteBuild
@@ -429,6 +430,19 @@ class SmiteController(QObject):
         self.overlay = SmiteOverlay()
         self.overlay.current_version = CURRENT_VERSION
         self.image_manager = ImageManager()
+
+        if not getattr(self, '_had_existing_config', False):
+            self._config["last_seen_version"] = CURRENT_VERSION
+            self._save_config()
+            self._pending_whats_new = False
+        elif (
+            self._config.get("last_seen_version", "") != CURRENT_VERSION
+            and load_changelog_entry(CURRENT_VERSION, self._config.get("language", "en")) is not None
+        ):
+            self._pending_whats_new = True
+        else:
+            self._pending_whats_new = False
+        self.overlay.window_shown.connect(self._maybe_show_whats_new)
         
         self.current_god_data = None
         self.all_builds = []
@@ -1177,11 +1191,31 @@ class SmiteController(QObject):
             self.overlay.raise_()
             self.overlay.activateWindow()
 
+    def _maybe_show_whats_new(self):
+        """Shows the post-update What's New card once when the overlay is visible, expanded, and unlocked."""
+        if not getattr(self, '_pending_whats_new', False):
+            return
+        if (
+            not self.overlay.isVisible()
+            or not self.overlay.is_expanded
+            or getattr(self.overlay, '_is_locked', False)
+        ):
+            return
+        self._pending_whats_new = False
+        self._config["last_seen_version"] = CURRENT_VERSION
+        self._save_config()
+        QTimer.singleShot(
+            250,
+            lambda: self.overlay.show_whats_new(CURRENT_VERSION, self._config.get("language", "en")),
+        )
+
     def _load_config(self) -> dict:
         import json
         config_path = os.path.join(get_appdata_dir(), "config.json")
+        self._had_existing_config = os.path.exists(config_path)
         defaults = {
             "language": "en",
+            "last_seen_version": "",
             "build_source": "builds",
             "last_used_source": "builds",
             "opacity_app": 1.0,        # Cała aplikacja globalnie

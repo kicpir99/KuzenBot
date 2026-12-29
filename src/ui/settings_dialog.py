@@ -14,6 +14,7 @@ from PyQt6.QtWidgets import (QApplication, QDialog, QTabWidget, QVBoxLayout, QHB
                              QPushButton, QWidget, QFrame,
                              QGroupBox, QScrollArea, QTextBrowser)
 from core.translations import _t
+from ui.components.whats_new import WhatsNewDialog, load_changelog_entry
 
 
 class SettingsDialog(QDialog):
@@ -207,6 +208,29 @@ class SettingsDialog(QDialog):
         app_version.setStyleSheet("font-size: 11px; color: #94a3b8;")
         app_version.setAlignment(Qt.AlignmentFlag.AlignCenter)
         about_layout.addWidget(app_version)
+
+        whats_new_btn = QPushButton(_t("btn_whats_new"))
+        whats_new_btn.setCursor(QCursor(Qt.CursorShape.PointingHandCursor))
+        whats_new_btn.setStyleSheet("""
+            QPushButton {
+                background-color: rgba(197, 160, 89, 0.14);
+                color: #C5A059;
+                border: 1px solid rgba(197, 160, 89, 0.45);
+                border-radius: 6px;
+                padding: 5px 14px;
+                font-size: 11px;
+                font-weight: 700;
+            }
+            QPushButton:hover {
+                background-color: rgba(197, 160, 89, 0.25);
+            }
+        """)
+        whats_new_btn.clicked.connect(self._open_whats_new)
+        wn_row = QHBoxLayout()
+        wn_row.addStretch()
+        wn_row.addWidget(whats_new_btn)
+        wn_row.addStretch()
+        about_layout.addLayout(wn_row)
 
         # Zmiana 2: Tłumaczony tekst kontaktu używając f-stringów i _t()
         contact_label = QLabel(
@@ -1152,6 +1176,21 @@ class SettingsDialog(QDialog):
         """Shows a message informing about required application restart."""
         if hasattr(self, 'restart_notice'):
             self.restart_notice.show()
+
+    def _open_whats_new(self):
+        lang = self._config.get("language", "en")
+        theme = self._config.get("theme", "gold")
+        font = self._config.get("font", "standard")
+        entry = load_changelog_entry(self._app_version, lang)
+        if entry:
+            dlg = WhatsNewDialog(
+                self._app_version,
+                entry,
+                theme_name=theme,
+                font_key=font,
+                parent=self,
+            )
+            dlg.exec()
 
     def _colorize_icon(self, image_path, hex_color):
         """Dynamically applies color tint to images (SVG via XML, PNG via mask)."""
