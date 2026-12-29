@@ -36,6 +36,28 @@ jobs:
       - name: Zbuduj instalator (Inno Setup)
         run: iscc kuzenbot_installer.iss
 
+      # 5b. Wyliczenie sumy kontrolnej SHA-256 instalatora
+      - name: Wylicz SHA-256 instalatora
+        shell: pwsh
+        run: |
+          $exe = Get-ChildItem -Path "Output\KuzenBot_Setup_*.exe" | Select-Object -First 1
+          if (-not $exe) {
+            Write-Error "Nie znaleziono instalatora w katalogu Output\"
+            exit 1
+          }
+          $hash = (Get-FileHash -Path $exe.FullName -Algorithm SHA256).Hash.ToLower()
+          "$hash  $($exe.Name)" | Out-File -FilePath "$($exe.FullName).sha256" -Encoding ascii
+          $tag = if ($exe.BaseName -match 'v(\d+)_(\d+)_(\d+)') { "$($matches[1]).$($matches[2]).$($matches[3])" } else { "X.Y.Z" }
+          $json = @"
+          {
+            "version": "$tag",
+            "url": "https://github.com/kicpir99/KuzenBot/releases/download/v$tag/$($exe.Name)",
+            "sha256": "$hash"
+          }
+          "@
+          Add-Content -Path $env:GITHUB_STEP_SUMMARY -Value "### Suma kontrolna instalatora`n``````json`n$json`n``````"
+          Write-Host "SHA-256 ($($exe.Name)): $hash"
+
       # 6. Udostępnienie gotowego pliku do pobrania
       # Zakładam, że Twój Inno Setup wypluwa plik do folderu "Output"
       - name: Prześlij gotowy instalator

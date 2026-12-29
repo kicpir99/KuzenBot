@@ -59,7 +59,7 @@ exe = EXE(
     codesign_identity=None,
     entitlements_file=None,
     icon='assets/logo.ico',    # Twoje logo
-    uac_admin=True,            # Uprawnienia Administratora dla skrótów!
+    uac_admin=False,           # Skróty używają natywnego WinAPI RegisterHotKey (bez praw Administratora!)
 )
 
 coll = COLLECT(
