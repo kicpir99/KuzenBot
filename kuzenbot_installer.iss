@@ -1,14 +1,14 @@
 [Setup]
 ; --- Podstawowe informacje ---
 AppName=KuzenBot App
-AppVersion=1.2.0
+AppVersion=1.2.1
 AppPublisher=kicpir99
 DefaultDirName={autopf}\KuzenBot
 DefaultGroupName=KuzenBot
 
 ; --- Ustawienia pliku wyjściowego ---
 OutputDir=Output
-OutputBaseFilename=KuzenBot_Setup_v1_2_0
+OutputBaseFilename=KuzenBot_Setup_v1_2_1
 Compression=lzma
 SolidCompression=yes
 SetupIconFile=assets\logo.ico
@@ -46,7 +46,7 @@ Name: "{group}\KuzenBot"; Filename: "{app}\KuzenBot_App.exe"
 Name: "{autodesktop}\KuzenBot"; Filename: "{app}\KuzenBot_App.exe"; Tasks: desktopicon
 
 [Run]
-Filename: "{app}\KuzenBot_App.exe"; Description: "{cm:LaunchProgram,KuzenBot}"; Flags: nowait postinstall shellexec
+Filename: "{app}\KuzenBot_App.exe"; Description: "{cm:LaunchProgram,KuzenBot}"; Flags: nowait postinstall shellexec runasoriginaluser
 
 [UninstallDelete]
 Type: filesandordirs; Name: "{app}"

@@ -20,7 +20,7 @@ from core.translations import Translator, _t
 from PyQt6.QtCore import QThread, pyqtSignal
 from PyQt6.QtNetwork import QLocalServer, QLocalSocket
 
-CURRENT_VERSION = "1.2.0"
+CURRENT_VERSION = "1.2.1"
 API_BASE_URL = "https://kuzenbot.duckdns.org/api/v1"
 
 STATE_LOADING = "loading"
@@ -1455,9 +1455,18 @@ class SmiteController(QObject):
         print(f"✅ [Updater] Pobrane! Uruchamiam instalator z: {installer_path}")
         self.overlay.btn_update.setText(_t("update_installing"))
         
-        # Otwiera instalator z wbudowaną dla Inno Setup flagą /SILENT 
-        subprocess.Popen([installer_path, '/SILENT', '/SP-'])
-        
+        # Otwiera instalator z podniesieniem UAC (uac_admin=False) i flagami Inno Setup /SILENT /SP-
+        if sys.platform == "win32":
+            import ctypes
+            ret = ctypes.windll.shell32.ShellExecuteW(
+                None, "runas", installer_path, "/SILENT /SP-", None, 1
+            )
+            if ret <= 32:
+                self._on_update_error(f"ShellExecuteW failed (code {ret})")
+                return
+        else:
+            subprocess.Popen([installer_path, '/SILENT', '/SP-'])
+
         # Zamykamy aplikację, aby instalator mógł nadpisać pliki!
         self._exit_app()
 
