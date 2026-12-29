@@ -1,1428 +1,2054 @@
 {
-  "items by stat": {
-    "category": "consumable",
-    "image_url": null
+  "adamantine sickle": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_AdamantineSickle.png",
+    "image_path": "Items/T2/Icon_T2_AdamantineSickle.png",
+    "cost": 1200
   },
-  "purification beads": {
-    "category": "relic",
-    "image_url": "https://cdn.smitesource.com/Items/Utility/T_Icon_Utility_PurificationBeads.png",
-    "image_path": "Items/Utility/T_Icon_Utility_PurificationBeads.png"
-  },
-  "blink rune": {
-    "category": "relic",
-    "image_url": "https://cdn.smitesource.com/Items/Utility/t_Blink_128.png",
-    "image_path": "Items/Utility/t_Blink_128.png"
-  },
-  "agility relic": {
-    "category": "relic",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_Relic_AgilityRelic.png",
-    "image_path": "Items/T3/Icon_Relic_AgilityRelic.png"
+  "adroit ring": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_AdroitRing.png",
+    "image_path": "Items/T2/Icon_T2_AdroitRing.png",
+    "cost": 650
   },
   "aegis of acceleration": {
     "category": "relic",
+    "is_t3": false,
     "image_url": "https://cdn.smitesource.com/Items/T3/Icon_Relic_AegisOfAcceleration.png",
-    "image_path": "Items/T3/Icon_Relic_AegisOfAcceleration.png"
-  },
-  "sundering arc": {
-    "category": "relic",
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icons_Influences_Sunder.png",
-    "image_path": "Items/AspectsInfluences/Icons_Influences_Sunder.png"
-  },
-  "phantom shell": {
-    "category": "relic",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_Relic_PhantomShell.png",
-    "image_path": "Items/T3/Icon_Relic_PhantomShell.png"
-  },
-  "shell of rebuke": {
-    "category": "relic",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_Relic_ShellOfRebuke.png",
-    "image_path": "Items/T3/Icon_Relic_ShellOfRebuke.png"
-  },
-  "sundering echo": {
-    "category": "relic",
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icons_Influences_SunderingEcho.png",
-    "image_path": "Items/AspectsInfluences/Icons_Influences_SunderingEcho.png"
-  },
-  "talisman of purification": {
-    "category": "relic",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TalismanOfPurification.png",
-    "image_path": "Items/T3/Icon_T3_TalismanOfPurification.png"
-  },
-  "blinking abyss": {
-    "category": "relic",
-    "image_url": "https://cdn.smitesource.com/Items/Utility/t_BlinkAbyss_128.png",
-    "image_path": "Items/Utility/t_BlinkAbyss_128.png"
-  },
-  "time-lock aegis": {
-    "category": "relic",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_Relic_TimeLockAegis.png",
-    "image_path": "Items/T3/Icon_Relic_TimeLockAegis.png"
+    "image_path": "Items/T3/Icon_Relic_AegisOfAcceleration.png",
+    "cost": 0
   },
   "agility greaves": {
     "category": "relic",
+    "is_t3": false,
     "image_url": "https://cdn.smitesource.com/Items/T3/Icon_Relic_AgilityGreaves.png",
-    "image_path": "Items/T3/Icon_Relic_AgilityGreaves.png"
+    "image_path": "Items/T3/Icon_Relic_AgilityGreaves.png",
+    "cost": 2500
   },
-  "heimdallr's sight": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_Curios_HeimdallrsSight.png",
-    "image_path": "Items/T3/Icons_Curios_HeimdallrsSight.png"
+  "agility relic": {
+    "category": "relic",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_Relic_AgilityRelic.png",
+    "image_path": "Items/T3/Icon_Relic_AgilityRelic.png",
+    "cost": 0
   },
-  "gjallarflare": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_Curios_Gjallarflare.png",
-    "image_path": "Items/T3/Icons_Curios_Gjallarflare.png"
+  "alchemist coat": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_AlchemistCoat.png",
+    "image_path": "Items/T3/Icon_T3_AlchemistCoat.png",
+    "cost": 2350
   },
-  "bifrost shard": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_Curios_BifrostShard.png",
-    "image_path": "Items/T3/Icons_Curios_BifrostShard.png"
+  "alternator mod": {
+    "category": "item",
+    "is_t3": false,
+    "tier": null,
+    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Alternater.png",
+    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Alternater.png",
+    "cost": 0
   },
-  "battle cry": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/InGameAssets/BuffsAndDebuffs/Icon_Buff_BattleCry.png",
-    "image_path": "InGameAssets/BuffsAndDebuffs/Icon_Buff_BattleCry.png"
+  "amanita charm": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_RestorativeAmanita.png",
+    "image_path": "Items/T3/Icon_T3_RestorativeAmanita.png",
+    "cost": 2350
   },
-  "eyes of the jungle": {
-    "category": "consumable",
-    "image_url": "https://wiki.smite2.com/images/thumb/Consumable_Eyes_of_the_Jungle.png/30px-Consumable_Eyes_of_the_Jungle.png?9506c"
+  "ancient signet": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_AncientSignet.png",
+    "image_path": "Items/T3/Icon_T3_AncientSignet.png",
+    "cost": 2600
   },
-  "runic bomb": {
-    "category": "consumable",
-    "image_url": "https://wiki.smite2.com/images/thumb/Consumable_Runic_Bomb.png/30px-Consumable_Runic_Bomb.png?91345"
-  },
-  "crystalline egg": {
-    "category": "consumable",
-    "image_url": "https://wiki.smite2.com/images/thumb/Consumable_Crystalline_Egg.png/30px-Consumable_Crystalline_Egg.png?fd203"
-  },
-  "obsidian dagger": {
-    "category": "consumable",
-    "image_url": "https://wiki.smite2.com/images/thumb/Consumable_Obsidian_Dagger.png/30px-Consumable_Obsidian_Dagger.png?a63cf"
-  },
-  "health potion": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/Consumables/Icon_Consumable_HealthPotion.png",
-    "image_path": "Items/Consumables/Icon_Consumable_HealthPotion.png"
-  },
-  "vision ward": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/Utility/Icon_Utility_Ward.png",
-    "image_path": "Items/Utility/Icon_Utility_Ward.png"
-  },
-  "multi potion": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/Consumables/Icon_Consumable_MultiPotion.png",
-    "image_path": "Items/Consumables/Icon_Consumable_MultiPotion.png"
-  },
-  "mana potion": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/Consumables/Icon_Consumable_ManaPotion.png",
-    "image_path": "Items/Consumables/Icon_Consumable_ManaPotion.png"
-  },
-  "sentry ward": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/Utility/Icon_Utility_SentryWard.png",
-    "image_path": "Items/Utility/Icon_Utility_SentryWard.png"
-  },
-  "health chalice": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_Container_ChaliceofHealing.png",
-    "image_path": "Items/T3/Icons_T3_Container_ChaliceofHealing.png"
-  },
-  "warding chalice": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_Container_ChaliceoftheOracle.png",
-    "image_path": "Items/T3/Icons_T3_Container_ChaliceoftheOracle.png"
-  },
-  "elixir of strength": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/Consumables/Icon_Consumable_ElixirOfStrength.png",
-    "image_path": "Items/Consumables/Icon_Consumable_ElixirOfStrength.png"
-  },
-  "elixir of intelligence": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/Consumables/Icon_Consumable_ElixirOfIntelligence.png",
-    "image_path": "Items/Consumables/Icon_Consumable_ElixirOfIntelligence.png"
-  },
-  "selflessness": {
-    "category": "starter",
-    "is_starter_t1": true,
-    "is_starter_t2": false,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_Selflessness.png",
-    "upgrades": [
-      "heroism"
-    ],
-    "image_path": "Items/AspectsInfluences/Icon_Starter_Selflessness.png"
-  },
-  "leather cowl": {
-    "category": "starter",
-    "is_starter_t1": true,
-    "is_starter_t2": false,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_LeatherCowl.png",
-    "upgrades": [
-      "hunter's cowl"
-    ],
-    "image_path": "Items/AspectsInfluences/Icon_Starter_LeatherCowl.png"
-  },
-  "bluestone pendant": {
-    "category": "starter",
-    "is_starter_t1": true,
-    "is_starter_t2": false,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_BluestonePendant.png",
-    "upgrades": [
-      "bluestone brooch"
-    ],
-    "image_path": "Items/AspectsInfluences/Icon_Starter_BluestonePendant.png"
-  },
-  "vampiric shroud": {
-    "category": "starter",
-    "is_starter_t1": true,
-    "is_starter_t2": false,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_VampiricCloak.png",
-    "upgrades": [
-      "blood-soaked shroud"
-    ],
-    "image_path": "Items/AspectsInfluences/Icon_VampiricCloak.png"
-  },
-  "war flag": {
-    "category": "starter",
-    "is_starter_t1": true,
-    "is_starter_t2": false,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_WarFlag.png",
-    "upgrades": [
-      "war banner"
-    ],
-    "image_path": "Items/AspectsInfluences/Icon_Starter_WarFlag.png"
-  },
-  "conduit gem": {
-    "category": "starter",
-    "is_starter_t1": true,
-    "is_starter_t2": false,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_ConduitGem.png",
-    "upgrades": [
-      "archmage's gem"
-    ],
-    "image_path": "Items/AspectsInfluences/Icon_Starter_ConduitGem.png"
-  },
-  "gilded arrow": {
-    "category": "starter",
-    "is_starter_t1": true,
-    "is_starter_t2": false,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_Arrow.png",
-    "upgrades": [
-      "sharpshooter's arrow"
-    ],
-    "image_path": "Items/AspectsInfluences/Icon_Starter_Arrow.png"
-  },
-  "sands of time": {
-    "category": "starter",
-    "is_starter_t1": true,
-    "is_starter_t2": false,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_SandsOfTime.png",
-    "upgrades": [
-      "pendulum of the ages"
-    ],
-    "image_path": "Items/AspectsInfluences/Icon_Starter_SandsOfTime.png"
-  },
-  "bumba's golden dagger": {
-    "category": "starter",
-    "is_starter_t1": true,
-    "is_starter_t2": false,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Bumbas_Dagger.png",
-    "upgrades": [
-      "bumba's spear"
-    ],
-    "image_path": "Items/AspectsInfluences/Icon_Bumbas_Dagger.png"
-  },
-  "bumba's cudgel": {
-    "category": "starter",
-    "is_starter_t1": true,
-    "is_starter_t2": false,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_BumbasCudgel.png",
-    "upgrades": [
-      "bumba's hammer"
-    ],
-    "image_path": "Items/AspectsInfluences/Icon_Starter_BumbasCudgel.png"
-  },
-  "warrior's axe": {
-    "category": "starter",
-    "is_starter_t1": true,
-    "is_starter_t2": false,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Aspect_Barbarian.png",
-    "upgrades": [
-      "sundering axe"
-    ],
-    "image_path": "Items/AspectsInfluences/Icon_Aspect_Barbarian.png"
-  },
-  "death's toll": {
-    "category": "starter",
-    "is_starter_t1": true,
-    "is_starter_t2": false,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_DeathsToll.png",
-    "upgrades": [
-      "death's embrace"
-    ],
-    "image_path": "Items/AspectsInfluences/Icon_Starter_DeathsToll.png"
-  },
-  "heroism": {
-    "category": "starter",
-    "is_starter_t1": false,
-    "is_starter_t2": true,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_Heroism.png",
-    "upgraded_from": "selflessness",
-    "image_path": "Items/AspectsInfluences/Icon_Starter_Heroism.png"
-  },
-  "war banner": {
-    "category": "starter",
-    "is_starter_t1": false,
-    "is_starter_t2": true,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_WarBanner.png",
-    "upgraded_from": "war flag",
-    "image_path": "Items/AspectsInfluences/Icon_Starter_WarBanner.png"
-  },
-  "bluestone brooch": {
-    "category": "starter",
-    "is_starter_t1": false,
-    "is_starter_t2": true,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_BluestoneBrooch.png",
-    "upgraded_from": "bluestone pendant",
-    "image_path": "Items/AspectsInfluences/Icon_Starter_BluestoneBrooch.png"
-  },
-  "hunter's cowl": {
-    "category": "starter",
-    "is_starter_t1": false,
-    "is_starter_t2": true,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_HuntersCowl.png",
-    "upgraded_from": "leather cowl",
-    "image_path": "Items/AspectsInfluences/Icon_Starter_HuntersCowl.png"
-  },
-  "blood-soaked shroud": {
-    "category": "starter",
-    "is_starter_t1": false,
-    "is_starter_t2": true,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_BloodsoakedShroud.png",
-    "upgraded_from": "vampiric shroud",
-    "image_path": "Items/AspectsInfluences/Icon_BloodsoakedShroud.png"
-  },
-  "sharpshooter's arrow": {
-    "category": "starter",
-    "is_starter_t1": false,
-    "is_starter_t2": true,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Aspect_Ranger.png",
-    "upgraded_from": "gilded arrow",
-    "image_path": "Items/AspectsInfluences/Icon_Aspect_Ranger.png"
-  },
-  "bumba's spear": {
-    "category": "starter",
-    "is_starter_t1": false,
-    "is_starter_t2": true,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Bumbas_Spear.png",
-    "upgraded_from": "bumba's golden dagger",
-    "image_path": "Items/AspectsInfluences/Icon_Bumbas_Spear.png"
+  "ancile": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_AncileShield.png",
+    "image_path": "Items/T3/Icon_T3_AncileShield.png",
+    "cost": 2500
   },
   "archmage's gem": {
     "category": "starter",
     "is_starter_t1": false,
     "is_starter_t2": true,
     "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Aspect_Arcanist.png",
-    "upgraded_from": "conduit gem",
-    "image_path": "Items/AspectsInfluences/Icon_Aspect_Arcanist.png"
+    "image_path": "Items/AspectsInfluences/Icon_Aspect_Arcanist.png",
+    "cost": 2150,
+    "upgraded_from": "conduit gem"
   },
-  "sundering axe": {
+  "arondight": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_Arondight.png",
+    "image_path": "Items/T3/Icons_T3_Arondight.png",
+    "cost": 2550
+  },
+  "ashwhorl acorn": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/Ratatoskrs_Acorns/Acorn_T3_Thickbark.png",
+    "image_path": "Items/Ratatoskrs_Acorns/Acorn_T3_Thickbark.png",
+    "cost": 2000
+  },
+  "avatar's parashu": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Parashu.png",
+    "image_path": "Items/T3/Icon_T3_Parashu.png",
+    "cost": 3700
+  },
+  "avenging blade": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_AvengingBlade.png",
+    "image_path": "Items/T3/Icon_T3_AvengingBlade.png",
+    "cost": 2650
+  },
+  "axe": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Axe.png",
+    "image_path": "Items/T1/Icon_T1_Axe.png",
+    "cost": 450
+  },
+  "bancroft's talon": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BancroftsTalon.png",
+    "image_path": "Items/T3/Icon_T3_BancroftsTalon.png",
+    "cost": 2300
+  },
+  "barbed carver": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BarbedCarver.png",
+    "image_path": "Items/T3/Icon_T3_BarbedCarver.png",
+    "cost": 2500
+  },
+  "baron's brew": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Gods/BaronSamedi/Abilities/Icons_Baron_Passive.png",
+    "image_path": "Gods/BaronSamedi/Abilities/Icons_Baron_Passive.png",
+    "cost": 100
+  },
+  "battle axe": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_BattleAxe.png",
+    "image_path": "Items/T2/Icon_T2_BattleAxe.png",
+    "cost": 900
+  },
+  "battle cry": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/InGameAssets/BuffsAndDebuffs/Icon_Buff_BattleCry.png",
+    "image_path": "InGameAssets/BuffsAndDebuffs/Icon_Buff_BattleCry.png",
+    "cost": 0
+  },
+  "berserker's shield": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_Berserker.png",
+    "image_path": "Items/T3/Icons_T3_Berserker.png",
+    "cost": 2400
+  },
+  "bifrost shard": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_Curios_BifrostShard.png",
+    "image_path": "Items/T3/Icons_Curios_BifrostShard.png",
+    "cost": 0
+  },
+  "blink rune": {
+    "category": "relic",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/Utility/t_Blink_128.png",
+    "image_path": "Items/Utility/t_Blink_128.png",
+    "cost": 0
+  },
+  "blinking abyss": {
+    "category": "relic",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/Utility/t_BlinkAbyss_128.png",
+    "image_path": "Items/Utility/t_BlinkAbyss_128.png",
+    "cost": 2600
+  },
+  "blood-bound book": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Blood-BoundBook.png",
+    "image_path": "Items/T3/Icon_T3_Blood-BoundBook.png",
+    "cost": 2250
+  },
+  "blood-soaked shroud": {
     "category": "starter",
     "is_starter_t1": false,
     "is_starter_t2": true,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_SunderingAxeUpgrade.png",
-    "upgraded_from": "warrior's axe",
-    "image_path": "Items/AspectsInfluences/Icon_Starter_SunderingAxeUpgrade.png"
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_BloodsoakedShroud.png",
+    "image_path": "Items/AspectsInfluences/Icon_BloodsoakedShroud.png",
+    "cost": 2100,
+    "upgraded_from": "vampiric shroud"
   },
-  "death's embrace": {
+  "bloodforge": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BloodForgedBlade.png",
+    "image_path": "Items/T3/Icon_T3_BloodForgedBlade.png",
+    "cost": 2650
+  },
+  "bluestone brooch": {
     "category": "starter",
     "is_starter_t1": false,
     "is_starter_t2": true,
-    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_DeathsTollUpgrade.png",
-    "upgraded_from": "death's toll",
-    "image_path": "Items/AspectsInfluences/Icon_Starter_DeathsTollUpgrade.png"
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_BluestoneBrooch.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_BluestoneBrooch.png",
+    "cost": 2100,
+    "upgraded_from": "bluestone pendant"
+  },
+  "bluestone pendant": {
+    "category": "starter",
+    "is_starter_t1": true,
+    "is_starter_t2": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_BluestonePendant.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_BluestonePendant.png",
+    "cost": 600,
+    "upgrades": [
+      "bluestone brooch"
+    ]
+  },
+  "book of thoth": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BookofThroth.png",
+    "image_path": "Items/T3/Icon_T3_BookofThroth.png",
+    "cost": 2300
+  },
+  "bow": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Bow.png",
+    "image_path": "Items/T1/Icon_T1_Bow.png",
+    "cost": 300
+  },
+  "bowl drum": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_BowlDrum.png",
+    "image_path": "Items/T2/Icon_T2_BowlDrum.png",
+    "cost": 750
+  },
+  "bracer of the abyss": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HandOfTheAbyss.png",
+    "image_path": "Items/T3/Icon_T3_HandOfTheAbyss.png",
+    "cost": 2500
+  },
+  "bragi's harp": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BragisHarp.png",
+    "image_path": "Items/T3/Icon_T3_BragisHarp.png",
+    "cost": 2550
+  },
+  "brawler's beat stick": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BrawlersRuin.png",
+    "image_path": "Items/T3/Icon_T3_BrawlersRuin.png",
+    "cost": 2500
+  },
+  "breastplate of valor": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BreastplateOfValor.png",
+    "image_path": "Items/T3/Icon_T3_BreastplateOfValor.png",
+    "cost": 2400
+  },
+  "briskberry acorn": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/Ratatoskrs_Acorns/Acorn_T3_Bristlebush.png",
+    "image_path": "Items/Ratatoskrs_Acorns/Acorn_T3_Bristlebush.png",
+    "cost": 2000
+  },
+  "bumba's cudgel": {
+    "category": "starter",
+    "is_starter_t1": true,
+    "is_starter_t2": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_BumbasCudgel.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_BumbasCudgel.png",
+    "cost": 650,
+    "upgrades": [
+      "bumba's hammer"
+    ]
+  },
+  "bumba's golden dagger": {
+    "category": "starter",
+    "is_starter_t1": true,
+    "is_starter_t2": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Bumbas_Dagger.png",
+    "image_path": "Items/AspectsInfluences/Icon_Bumbas_Dagger.png",
+    "cost": 650,
+    "upgrades": [
+      "bumba's spear"
+    ]
   },
   "bumba's hammer": {
     "category": "starter",
     "is_starter_t1": false,
     "is_starter_t2": true,
     "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_BumbasHammer.png",
-    "upgraded_from": "bumba's cudgel",
-    "image_path": "Items/AspectsInfluences/Icon_Starter_BumbasHammer.png"
+    "image_path": "Items/AspectsInfluences/Icon_Starter_BumbasHammer.png",
+    "cost": 2150,
+    "upgraded_from": "bumba's cudgel"
+  },
+  "bumba's spear": {
+    "category": "starter",
+    "is_starter_t1": false,
+    "is_starter_t2": true,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Bumbas_Spear.png",
+    "image_path": "Items/AspectsInfluences/Icon_Bumbas_Spear.png",
+    "cost": 2150,
+    "upgraded_from": "bumba's golden dagger"
+  },
+  "caestus": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_Caestus.png",
+    "image_path": "Items/T2/Icon_T2_Caestus.png",
+    "cost": 1000
+  },
+  "captain's ring": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_CaptainsRing.png",
+    "image_path": "Items/T2/Icon_T2_CaptainsRing.png",
+    "cost": 800
+  },
+  "chandra's grace": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_ChandrasGrace.png",
+    "image_path": "Items/T3/Icons_T3_ChandrasGrace.png",
+    "cost": 2300
+  },
+  "chronos' pendant": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ChronosPendant.png",
+    "image_path": "Items/T3/Icon_T3_ChronosPendant.png",
+    "cost": 2400
+  },
+  "circe's hexstone": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_CircesHexstone.png",
+    "image_path": "Items/T3/Icon_T3_CircesHexstone.png",
+    "cost": 2750
+  },
+  "circle of protection": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_Zisurru.png",
+    "image_path": "Items/T2/Icon_T2_Zisurru.png",
+    "cost": 750
+  },
+  "circlet": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Circlet.png",
+    "image_path": "Items/T1/Icon_T1_Circlet.png",
+    "cost": 300
+  },
+  "cleric's cloak": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_ClericsCloak.png",
+    "image_path": "Items/T2/Icon_T2_ClericsCloak.png",
+    "cost": 800
+  },
+  "combat boots": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_CombatBoots.png",
+    "image_path": "Items/T2/Icon_T2_CombatBoots.png",
+    "cost": 900
+  },
+  "conduit gem": {
+    "category": "starter",
+    "is_starter_t1": true,
+    "is_starter_t2": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_ConduitGem.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_ConduitGem.png",
+    "cost": 650,
+    "upgrades": [
+      "archmage's gem"
+    ]
+  },
+  "contagion": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Contagion.png",
+    "image_path": "Items/T3/Icon_T3_Contagion.png",
+    "cost": 2400
+  },
+  "cursed sickle": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_CursedSickle.png",
+    "image_path": "Items/T2/Icon_T2_CursedSickle.png",
+    "cost": 850
+  },
+  "dagger of frenzy": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DaggerOfFrenzy.png",
+    "image_path": "Items/T3/Icon_T3_DaggerOfFrenzy.png",
+    "cost": 2500
+  },
+  "damaru": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Damaru.png",
+    "image_path": "Items/T3/Icon_T3_Damaru.png",
+    "cost": 2500
+  },
+  "daybreak gavel": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DaybreakGavel.png",
+    "image_path": "Items/T3/Icon_T3_DaybreakGavel.png",
+    "cost": 2500
+  },
+  "death metal": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DeathMetal.png",
+    "image_path": "Items/T3/Icon_T3_DeathMetal.png",
+    "cost": 2500
+  },
+  "death's embrace": {
+    "category": "starter",
+    "is_starter_t1": false,
+    "is_starter_t2": true,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_DeathsTollUpgrade.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_DeathsTollUpgrade.png",
+    "cost": 2150,
+    "upgraded_from": "death's toll"
+  },
+  "death's toll": {
+    "category": "starter",
+    "is_starter_t1": true,
+    "is_starter_t2": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_DeathsToll.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_DeathsToll.png",
+    "cost": 650,
+    "upgrades": [
+      "death's embrace"
+    ]
+  },
+  "deathbringer": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Deathbringer.png",
+    "image_path": "Items/T3/Icon_T3_Deathbringer.png",
+    "cost": 2900
+  },
+  "demon blade": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BanefulRapier.png",
+    "image_path": "Items/T3/Icon_T3_BanefulRapier.png",
+    "cost": 2750
+  },
+  "devourer's gauntlet": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DevoursGloves.png",
+    "image_path": "Items/T3/Icon_T3_DevoursGloves.png",
+    "cost": 2500
+  },
+  "divine ruin": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DivineRuin.png",
+    "image_path": "Items/T3/Icon_T3_DivineRuin.png",
+    "cost": 2500
+  },
+  "dominance": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Dominance.png",
+    "image_path": "Items/T3/Icon_T3_Dominance.png",
+    "cost": 2600
+  },
+  "doom orb": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DoomOrb.png",
+    "image_path": "Items/T3/Icon_T3_DoomOrb.png",
+    "cost": 2700
+  },
+  "doublet of binding": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_DoubletOfBinding.png",
+    "image_path": "Items/T3/Icons_T3_DoubletOfBinding.png",
+    "cost": 2700
+  },
+  "draconic scale": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_DraconicScales.png",
+    "image_path": "Items/T3/Icons_T3_DraconicScales.png",
+    "cost": 2700
+  },
+  "dreamer's idol": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DreamersIdol.png",
+    "image_path": "Items/T3/Icon_T3_DreamersIdol.png",
+    "cost": 3500
+  },
+  "dual mod": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Dual.png",
+    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Dual.png",
+    "cost": 0
+  },
+  "dwarven plate": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DwarfForgedPlate_Physical.png",
+    "image_path": "Items/T3/Icon_T3_DwarfForgedPlate_Physical.png",
+    "cost": 2800
+  },
+  "efficiency mod": {
+    "category": "item",
+    "is_t3": false,
+    "tier": null,
+    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Efficiency.png",
+    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Efficiency.png",
+    "cost": 0
+  },
+  "elixir of intelligence": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/Consumables/Icon_Consumable_ElixirOfIntelligence.png",
+    "image_path": "Items/Consumables/Icon_Consumable_ElixirOfIntelligence.png",
+    "cost": 3000
+  },
+  "elixir of strength": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/Consumables/Icon_Consumable_ElixirOfStrength.png",
+    "image_path": "Items/Consumables/Icon_Consumable_ElixirOfStrength.png",
+    "cost": 3000
+  },
+  "enchanted bracelet": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_EnchantedBracelet.png",
+    "image_path": "Items/T2/Icon_T2_EnchantedBracelet.png",
+    "cost": 900
+  },
+  "engraved guard": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_EngravedGuard.png",
+    "image_path": "Items/T2/Icon_T2_EngravedGuard.png",
+    "cost": 800
+  },
+  "eros' bow": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/DesignTemp/erosbow.png",
+    "image_path": "Items/T3/DesignTemp/erosbow.png",
+    "cost": 2300
+  },
+  "erosion": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Erosion.png",
+    "image_path": "Items/T3/Icon_T3_Erosion.png",
+    "cost": 2400
+  },
+  "ethereal staff": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_EtherealStaff.png",
+    "image_path": "Items/T3/Icon_T3_EtherealStaff.png",
+    "cost": 2550
+  },
+  "evil eye": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_EvilEye.png",
+    "image_path": "Items/T2/Icon_T2_EvilEye.png",
+    "cost": 1200
+  },
+  "eye of erebus": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_EyeOfErebus.png",
+    "image_path": "Items/T3/Icon_T3_EyeOfErebus.png",
+    "cost": 2600
+  },
+  "eye of providence": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_EyeOfProvidence.png",
+    "image_path": "Items/T3/Icon_T3_EyeOfProvidence.png",
+    "cost": 2300
+  },
+  "eye of the storm": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_EyeOfTheStorm.png",
+    "image_path": "Items/T3/Icon_T3_EyeOfTheStorm.png",
+    "cost": 2600
+  },
+  "flaming pearl": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_FlamingPearl.png",
+    "image_path": "Items/T2/Icon_T2_FlamingPearl.png",
+    "cost": 950
+  },
+  "freya's tears": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_FreyasTears.png",
+    "image_path": "Items/T3/Icon_T3_FreyasTears.png",
+    "cost": 2600
+  },
+  "gauntlet of thebes": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_GauntletOfThebes.png",
+    "image_path": "Items/T3/Icon_T3_GauntletOfThebes.png",
+    "cost": 2200
+  },
+  "gem": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Gem.png",
+    "image_path": "Items/T1/Icon_T1_Gem.png",
+    "cost": 450
+  },
+  "gem of focus": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_GemOfFocus.png",
+    "image_path": "Items/T3/Icon_T3_GemOfFocus.png",
+    "cost": 2550
+  },
+  "gem of isolation": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_GemOfIsolation.png",
+    "image_path": "Items/T3/Icon_T3_GemOfIsolation.png",
+    "cost": 2450
+  },
+  "genie's lamp": {
+    "category": "item",
+    "is_t3": false,
+    "tier": null,
+    "image_url": "https://cdn.smitesource.com/Gods/Aladdin/Abilities/t_Item_Aladdin_Lamp.png",
+    "image_path": "Gods/Aladdin/Abilities/t_Item_Aladdin_Lamp.png",
+    "cost": 0
+  },
+  "genji's guard": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_GenjisGuard.png",
+    "image_path": "Items/T3/Icon_T3_GenjisGuard.png",
+    "cost": 2350
+  },
+  "gilded arrow": {
+    "category": "starter",
+    "is_starter_t1": true,
+    "is_starter_t2": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_Arrow.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_Arrow.png",
+    "cost": 650,
+    "upgrades": [
+      "sharpshooter's arrow"
+    ]
+  },
+  "gjallarflare": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_Curios_Gjallarflare.png",
+    "image_path": "Items/T3/Icons_Curios_Gjallarflare.png",
+    "cost": 0
+  },
+  "gladiator's shield": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_LorgMor.png",
+    "image_path": "Items/T3/Icon_T3_LorgMor.png",
+    "cost": 2450
+  },
+  "glorious pridwen": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Glorious_Pridwen.png",
+    "image_path": "Items/T3/Icon_T3_Glorious_Pridwen.png",
+    "cost": 2550
+  },
+  "gluttonous grimoire": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_GluttonousGrimoire.png",
+    "image_path": "Items/T3/Icon_T3_GluttonousGrimoire.png",
+    "cost": 2600
+  },
+  "golden blade": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_GoldenBlade.png",
+    "image_path": "Items/T3/Icon_T3_GoldenBlade.png",
+    "cost": 2450
+  },
+  "hastened fatalis": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HastenedFatalis.png",
+    "image_path": "Items/T3/Icon_T3_HastenedFatalis.png",
+    "cost": 2650
+  },
+  "health chalice": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_Container_ChaliceofHealing.png",
+    "image_path": "Items/T3/Icons_T3_Container_ChaliceofHealing.png",
+    "cost": 400
+  },
+  "health potion": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/Consumables/Icon_Consumable_HealthPotion.png",
+    "image_path": "Items/Consumables/Icon_Consumable_HealthPotion.png",
+    "cost": 50
+  },
+  "heartseeker": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Heartseeker.png",
+    "image_path": "Items/T3/Icon_T3_Heartseeker.png",
+    "cost": 3000
+  },
+  "heartwood charm": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HeartwoodCHarm.png",
+    "image_path": "Items/T3/Icon_T3_HeartwoodCHarm.png",
+    "cost": 2500
+  },
+  "heimdallr's sight": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_Curios_HeimdallrsSight.png",
+    "image_path": "Items/T3/Icons_Curios_HeimdallrsSight.png",
+    "cost": 0
+  },
+  "helm of darkness": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HelmOfDarkness.png",
+    "image_path": "Items/T3/Icon_T3_HelmOfDarkness.png",
+    "cost": 2700
+  },
+  "helm of radiance": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HelmOfRadiance.png",
+    "image_path": "Items/T3/Icon_T3_HelmOfRadiance.png",
+    "cost": 2500
+  },
+  "heroism": {
+    "category": "starter",
+    "is_starter_t1": false,
+    "is_starter_t2": true,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_Heroism.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_Heroism.png",
+    "cost": 1800,
+    "upgraded_from": "selflessness"
+  },
+  "hide of the nemean lion": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HideoftheNemeanLion.png",
+    "image_path": "Items/T3/Icon_T3_HideoftheNemeanLion.png",
+    "cost": 2550
+  },
+  "hooked sword": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_HookedSword.png",
+    "image_path": "Items/T2/Icon_T2_HookedSword.png",
+    "cost": 900
+  },
+  "hunter's bow": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_HuntersBow.png",
+    "image_path": "Items/T2/Icon_T2_HuntersBow.png",
+    "cost": 750
+  },
+  "hunter's cowl": {
+    "category": "starter",
+    "is_starter_t1": false,
+    "is_starter_t2": true,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_HuntersCowl.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_HuntersCowl.png",
+    "cost": 2100,
+    "upgraded_from": "leather cowl"
+  },
+  "hussar's wings": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HussarsWings.png",
+    "image_path": "Items/T3/Icon_T3_HussarsWings.png",
+    "cost": 3500
+  },
+  "hydra's lament": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HydrasLament.png",
+    "image_path": "Items/T3/Icon_T3_HydrasLament.png",
+    "cost": 2450
+  },
+  "infused axe": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_InfusedAxe.png",
+    "image_path": "Items/T2/Icon_T2_InfusedAxe.png",
+    "cost": 1050
+  },
+  "jade scepter": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_JadeScepter.png",
+    "image_path": "Items/T3/Icon_T3_JadeScepter.png",
+    "cost": 2750
+  },
+  "jotunn's revenge": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_JotunnsRevenge.png",
+    "image_path": "Items/T3/Icon_T3_JotunnsRevenge.png",
+    "cost": 2400
+  },
+  "killing stone": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_KillingStone.png",
+    "image_path": "Items/T2/Icon_T2_KillingStone.png",
+    "cost": 900
+  },
+  "kinetic cuirass": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_KineticCuirass.png",
+    "image_path": "Items/T3/Icon_T3_KineticCuirass.png",
+    "cost": 2400
+  },
+  "kopesh": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_Kopesh.png",
+    "image_path": "Items/T2/Icon_T2_Kopesh.png",
+    "cost": 1250
+  },
+  "leather cowl": {
+    "category": "starter",
+    "is_starter_t1": true,
+    "is_starter_t2": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_LeatherCowl.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_LeatherCowl.png",
+    "cost": 600,
+    "upgrades": [
+      "hunter's cowl"
+    ]
+  },
+  "legionnaire armor": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_LegionnaireArmor.png",
+    "image_path": "Items/T2/Icon_T2_LegionnaireArmor.png",
+    "cost": 750
+  },
+  "lernaean bow": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/DesignTemp/Icon_T3_LernaeanBow.png",
+    "image_path": "Items/T3/DesignTemp/Icon_T3_LernaeanBow.png",
+    "cost": 2500
+  },
+  "leviathan's hide": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_LevianthansHide.png",
+    "image_path": "Items/T3/Icon_T3_LevianthansHide.png",
+    "cost": 2400
+  },
+  "lifebinder": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Lifebinder.png",
+    "image_path": "Items/T3/Icon_T3_Lifebinder.png",
+    "cost": 2400
+  },
+  "lively acorn": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/Ratatoskrs_Acorns/Acorn_T2_LivelyAcorn.png",
+    "image_path": "Items/Ratatoskrs_Acorns/Acorn_T2_LivelyAcorn.png",
+    "cost": 600
+  },
+  "lotus sickle": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_LotusSickle.png",
+    "image_path": "Items/T3/Icon_T3_LotusSickle.png",
+    "cost": 2150
+  },
+  "lucerne hammer": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_LucerneHammer.png",
+    "image_path": "Items/T2/Icon_T2_LucerneHammer.png",
+    "cost": 1250
+  },
+  "magi's cloak": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/magisshelter.png",
+    "image_path": "Items/T3/magisshelter.png",
+    "cost": 2400
+  },
+  "magic acorn": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/Ratatoskrs_Acorns/Acorn_T1_MagicAcorn.png",
+    "image_path": "Items/Ratatoskrs_Acorns/Acorn_T1_MagicAcorn.png",
+    "cost": 0
+  },
+  "mana potion": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/Consumables/Icon_Consumable_ManaPotion.png",
+    "image_path": "Items/Consumables/Icon_Consumable_ManaPotion.png",
+    "cost": 50
+  },
+  "mana tome": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_ManaTome.png",
+    "image_path": "Items/T2/Icon_T2_ManaTome.png",
+    "cost": 500
+  },
+  "manchu bow": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_ManchuBow.png",
+    "image_path": "Items/T2/Icon_T2_ManchuBow.png",
+    "cost": 950
+  },
+  "mantle of discord": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_MantleOfDiscord.png",
+    "image_path": "Items/T3/Icon_T3_MantleOfDiscord.png",
+    "cost": 2600
+  },
+  "masterwork mod": {
+    "category": "item",
+    "is_t3": false,
+    "tier": null,
+    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Masterwork.png",
+    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Masterwork.png",
+    "cost": 0
+  },
+  "medal of defense": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_MedalOfDefense.png",
+    "image_path": "Items/T2/Icon_T2_MedalOfDefense.png",
+    "cost": 850
+  },
+  "medal of disruption": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_MedalOfDisruption.png",
+    "image_path": "Items/T2/Icon_T2_MedalOfDisruption.png",
+    "cost": 850
+  },
+  "medallion": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Medallion.png",
+    "image_path": "Items/T1/Icon_T1_Medallion.png",
+    "cost": 300
+  },
+  "meditation": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/Utility/Icon_Utility_Meditation.png",
+    "image_path": "Items/Utility/Icon_Utility_Meditation.png",
+    "cost": 0
+  },
+  "mercury's talaria": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_MercurysTalaria.png",
+    "image_path": "Items/T3/Icons_T3_MercurysTalaria.png",
+    "cost": 2500
+  },
+  "midgardian mail": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_MidgardianMail.png",
+    "image_path": "Items/T3/Icons_T3_MidgardianMail.png",
+    "cost": 2400
+  },
+  "mote of chaos": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SoulLocket.png",
+    "image_path": "Items/T3/Icon_T3_SoulLocket.png",
+    "cost": 1250
+  },
+  "multi potion": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/Consumables/Icon_Consumable_MultiPotion.png",
+    "image_path": "Items/Consumables/Icon_Consumable_MultiPotion.png",
+    "cost": 50
+  },
+  "musashi's dual swords": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_MusashisDualSwords.png",
+    "image_path": "Items/T3/Icon_T3_MusashisDualSwords.png",
+    "cost": 2600
+  },
+  "mystical mail": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_MysticalMail.png",
+    "image_path": "Items/T3/Icons_T3_MysticalMail.png",
+    "cost": 2550
+  },
+  "necronomicon": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Necronomicon.png",
+    "image_path": "Items/T3/Icon_T3_Necronomicon.png",
+    "cost": 2550
+  },
+  "nimble ring": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_NimbleRing.png",
+    "image_path": "Items/T3/Icon_T3_NimbleRing.png",
+    "cost": 2500
+  },
+  "oath-sworn spear": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SerpentSpear.png",
+    "image_path": "Items/T3/Icon_T3_SerpentSpear.png",
+    "cost": 2550
+  },
+  "obsidian shard": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BalorsEye.png",
+    "image_path": "Items/T3/Icon_T3_BalorsEye.png",
+    "cost": 2900
+  },
+  "odigba": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_IlekeNecklace.png",
+    "image_path": "Items/T2/Icon_T2_IlekeNecklace.png",
+    "cost": 800
+  },
+  "odysseus' bow": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_OdysseusBow.png",
+    "image_path": "Items/T3/Icon_T3_OdysseusBow.png",
+    "cost": 2450
+  },
+  "olmec blue": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_OlmecBlue.png",
+    "image_path": "Items/T2/Icon_T2_OlmecBlue.png",
+    "cost": 700
+  },
+  "omen drum": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Items_T3_OmenDrum.png",
+    "image_path": "Items/T3/Items_T3_OmenDrum.png",
+    "cost": 2800
+  },
+  "oni hunter's garb": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_OniHuntersGarb.png",
+    "image_path": "Items/T3/Icons_T3_OniHuntersGarb.png",
+    "cost": 2500
+  },
+  "oracle staff": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_OracleStaff.png",
+    "image_path": "Items/T2/Icon_T2_OracleStaff.png",
+    "cost": 950
+  },
+  "pendulum blade": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_PendulumBlade.png",
+    "image_path": "Items/T3/Icon_T3_PendulumBlade.png",
+    "cost": 2750
   },
   "pendulum of the ages": {
     "category": "starter",
     "is_starter_t1": false,
     "is_starter_t2": true,
     "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_SandsOfTimeUpgrade.png",
-    "upgraded_from": "sands of time",
-    "image_path": "Items/AspectsInfluences/Icon_Starter_SandsOfTimeUpgrade.png"
-  },
-  "bow": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Bow.png",
-    "image_path": "Items/T1/Icon_T1_Bow.png"
-  },
-  "shield": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Shield.png",
-    "image_path": "Items/T1/Icon_T1_Shield.png"
-  },
-  "sash": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Sash.png",
-    "image_path": "Items/T1/Icon_T1_Sash.png"
-  },
-  "rune": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Rune.png",
-    "image_path": "Items/T1/Icon_T1_Rune.png"
-  },
-  "reliquary": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Reliquary.png",
-    "image_path": "Items/T1/Icon_T1_Reliquary.png"
-  },
-  "medallion": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Medallion.png",
-    "image_path": "Items/T1/Icon_T1_Medallion.png"
-  },
-  "circlet": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Circlet.png",
-    "image_path": "Items/T1/Icon_T1_Circlet.png"
-  },
-  "ring": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Ring.png",
-    "image_path": "Items/T1/Icon_T1_Ring.png"
-  },
-  "axe": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Axe.png",
-    "image_path": "Items/T1/Icon_T1_Axe.png"
-  },
-  "gem": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Gem.png",
-    "image_path": "Items/T1/Icon_T1_Gem.png"
-  },
-  "scythe": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Scythe.png",
-    "image_path": "Items/T1/Icon_T1_Scythe.png"
-  },
-  "sabre": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Sabre.png",
-    "image_path": "Items/T1/Icon_T1_Sabre.png"
-  },
-  "mana tome": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_ManaTome.png",
-    "image_path": "Items/T2/Icon_T2_ManaTome.png"
-  },
-  "adroit ring": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_AdroitRing.png",
-    "image_path": "Items/T2/Icon_T2_AdroitRing.png"
-  },
-  "olmec blue": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_OlmecBlue.png",
-    "image_path": "Items/T2/Icon_T2_OlmecBlue.png"
-  },
-  "hunter's bow": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_HuntersBow.png",
-    "image_path": "Items/T2/Icon_T2_HuntersBow.png"
-  },
-  "circle of protection": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_Zisurru.png",
-    "image_path": "Items/T2/Icon_T2_Zisurru.png"
-  },
-  "bowl drum": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_BowlDrum.png",
-    "image_path": "Items/T2/Icon_T2_BowlDrum.png"
-  },
-  "legionnaire armor": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_LegionnaireArmor.png",
-    "image_path": "Items/T2/Icon_T2_LegionnaireArmor.png"
-  },
-  "cleric's cloak": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_ClericsCloak.png",
-    "image_path": "Items/T2/Icon_T2_ClericsCloak.png"
-  },
-  "odigba": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_IlekeNecklace.png",
-    "image_path": "Items/T2/Icon_T2_IlekeNecklace.png"
-  },
-  "sage's ring": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_SagesRing.png",
-    "image_path": "Items/T2/Icon_T2_SagesRing.png"
-  },
-  "veve charm": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_VeveCharm.png",
-    "image_path": "Items/T2/Icon_T2_VeveCharm.png"
-  },
-  "engraved guard": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_EngravedGuard.png",
-    "image_path": "Items/T2/Icon_T2_EngravedGuard.png"
-  },
-  "captain's ring": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_CaptainsRing.png",
-    "image_path": "Items/T2/Icon_T2_CaptainsRing.png"
-  },
-  "runic hide": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_RunicHide.png",
-    "image_path": "Items/T2/Icon_T2_RunicHide.png"
-  },
-  "medal of disruption": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_MedalOfDisruption.png",
-    "image_path": "Items/T2/Icon_T2_MedalOfDisruption.png"
-  },
-  "cursed sickle": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_CursedSickle.png",
-    "image_path": "Items/T2/Icon_T2_CursedSickle.png"
-  },
-  "medal of defense": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_MedalOfDefense.png",
-    "image_path": "Items/T2/Icon_T2_MedalOfDefense.png"
-  },
-  "plated metal": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_PlatedArmor.png",
-    "image_path": "Items/T2/Icon_T2_PlatedArmor.png"
-  },
-  "battle axe": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_BattleAxe.png",
-    "image_path": "Items/T2/Icon_T2_BattleAxe.png"
-  },
-  "soul reliquary": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_SoulReliquary.png",
-    "image_path": "Items/T2/Icon_T2_SoulReliquary.png"
-  },
-  "combat boots": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_CombatBoots.png",
-    "image_path": "Items/T2/Icon_T2_CombatBoots.png"
-  },
-  "enchanted bracelet": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_EnchantedBracelet.png",
-    "image_path": "Items/T2/Icon_T2_EnchantedBracelet.png"
-  },
-  "void shard": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_VoidShard.png",
-    "image_path": "Items/T2/Icon_T2_VoidShard.png"
-  },
-  "killing stone": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_KillingStone.png",
-    "image_path": "Items/T2/Icon_T2_KillingStone.png"
-  },
-  "manchu bow": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_ManchuBow.png",
-    "image_path": "Items/T2/Icon_T2_ManchuBow.png"
-  },
-  "oracle staff": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_OracleStaff.png",
-    "image_path": "Items/T2/Icon_T2_OracleStaff.png"
-  },
-  "flaming pearl": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_FlamingPearl.png",
-    "image_path": "Items/T2/Icon_T2_FlamingPearl.png"
-  },
-  "ring of dispel": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_RingOfDispel.png",
-    "image_path": "Items/T2/Icon_T2_RingOfDispel.png"
-  },
-  "hooked sword": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_HookedSword.png",
-    "image_path": "Items/T2/Icon_T2_HookedSword.png"
-  },
-  "skeggox": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_Skeggox.png",
-    "image_path": "Items/T2/Icon_T2_Skeggox.png"
-  },
-  "survivor's sash": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_SurvivorsSash.png",
-    "image_path": "Items/T2/Icon_T2_SurvivorsSash.png"
-  },
-  "caestus": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_Caestus.png",
-    "image_path": "Items/T2/Icon_T2_Caestus.png"
-  },
-  "infused axe": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_InfusedAxe.png",
-    "image_path": "Items/T2/Icon_T2_InfusedAxe.png"
-  },
-  "zither": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_Zither.png",
-    "image_path": "Items/T2/Icon_T2_Zither.png"
-  },
-  "stalwart sigil": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_Sigil.png",
-    "image_path": "Items/T2/Icon_T2_Sigil.png"
-  },
-  "evil eye": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_EvilEye.png",
-    "image_path": "Items/T2/Icon_T2_EvilEye.png"
-  },
-  "adamantine sickle": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_AdamantineSickle.png",
-    "image_path": "Items/T2/Icon_T2_AdamantineSickle.png"
-  },
-  "lucerne hammer": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_LucerneHammer.png",
-    "image_path": "Items/T2/Icon_T2_LucerneHammer.png"
-  },
-  "mote of chaos": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SoulLocket.png",
-    "image_path": "Items/T3/Icon_T3_SoulLocket.png"
-  },
-  "kopesh": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_Kopesh.png",
-    "image_path": "Items/T2/Icon_T2_Kopesh.png"
-  },
-  "blood-bound book": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Blood-BoundBook.png",
-    "image_path": "Items/T3/Icon_T3_Blood-BoundBook.png"
-  },
-  "bancroft's talon": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BancroftsTalon.png",
-    "image_path": "Items/T3/Icon_T3_BancroftsTalon.png"
-  },
-  "book of thoth": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BookofThroth.png",
-    "image_path": "Items/T3/Icon_T3_BookofThroth.png"
-  },
-  "eros' bow": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/DesignTemp/erosbow.png",
-    "image_path": "Items/T3/DesignTemp/erosbow.png"
-  },
-  "sun beam bow": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_DesignTemp_T3_NewSunBeamBow.png",
-    "image_path": "Items/T3/Icons_DesignTemp_T3_NewSunBeamBow.png"
-  },
-  "jotunn's revenge": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_JotunnsRevenge.png",
-    "image_path": "Items/T3/Icon_T3_JotunnsRevenge.png"
-  },
-  "chronos' pendant": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ChronosPendant.png",
-    "image_path": "Items/T3/Icon_T3_ChronosPendant.png"
-  },
-  "transcendence": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Transcendence.png",
-    "image_path": "Items/T3/Icon_T3_Transcendence.png"
-  },
-  "odysseus' bow": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_OdysseusBow.png",
-    "image_path": "Items/T3/Icon_T3_OdysseusBow.png"
-  },
-  "rage": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Rage.png",
-    "image_path": "Items/T3/Icon_T3_Rage.png"
-  },
-  "hydra's lament": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HydrasLament.png",
-    "image_path": "Items/T3/Icon_T3_HydrasLament.png"
-  },
-  "vital amplifier": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_VitalAmplifier.png",
-    "image_path": "Items/T3/Icon_T3_VitalAmplifier.png"
-  },
-  "daybreak gavel": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DaybreakGavel.png",
-    "image_path": "Items/T3/Icon_T3_DaybreakGavel.png"
-  },
-  "bracer of the abyss": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HandOfTheAbyss.png",
-    "image_path": "Items/T3/Icon_T3_HandOfTheAbyss.png"
-  },
-  "barbed carver": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BarbedCarver.png",
-    "image_path": "Items/T3/Icon_T3_BarbedCarver.png"
-  },
-  "nimble ring": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_NimbleRing.png",
-    "image_path": "Items/T3/Icon_T3_NimbleRing.png"
-  },
-  "mercury's talaria": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_MercurysTalaria.png",
-    "image_path": "Items/T3/Icons_T3_MercurysTalaria.png"
-  },
-  "dagger of frenzy": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DaggerOfFrenzy.png",
-    "image_path": "Items/T3/Icon_T3_DaggerOfFrenzy.png"
-  },
-  "lernaean bow": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/DesignTemp/Icon_T3_LernaeanBow.png",
-    "image_path": "Items/T3/DesignTemp/Icon_T3_LernaeanBow.png"
-  },
-  "devourer's gauntlet": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DevoursGloves.png",
-    "image_path": "Items/T3/Icon_T3_DevoursGloves.png"
-  },
-  "divine ruin": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DivineRuin.png",
-    "image_path": "Items/T3/Icon_T3_DivineRuin.png"
-  },
-  "soul gem": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_SoulGem.png",
-    "image_path": "Items/T3/Icons_T3_SoulGem.png"
-  },
-  "the executioner": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TheExecutioner.png",
-    "image_path": "Items/T3/Icon_T3_TheExecutioner.png"
-  },
-  "gem of focus": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_GemOfFocus.png",
-    "image_path": "Items/T3/Icon_T3_GemOfFocus.png"
-  },
-  "bloodforge": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BloodForgedBlade.png",
-    "image_path": "Items/T3/Icon_T3_BloodForgedBlade.png"
-  },
-  "polynomicon": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Polynomicon.png",
-    "image_path": "Items/T3/Icon_T3_Polynomicon.png"
-  },
-  "necronomicon": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Necronomicon.png",
-    "image_path": "Items/T3/Icon_T3_Necronomicon.png"
-  },
-  "oath-sworn spear": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SerpentSpear.png",
-    "image_path": "Items/T3/Icon_T3_SerpentSpear.png"
-  },
-  "bragi's harp": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BragisHarp.png",
-    "image_path": "Items/T3/Icon_T3_BragisHarp.png"
-  },
-  "qin's blade": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_QinsBlade.png",
-    "image_path": "Items/T3/Icon_T3_QinsBlade.png"
-  },
-  "typhon's heart": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TyphonsHeart.png",
-    "image_path": "Items/T3/Icon_T3_TyphonsHeart.png"
-  },
-  "gluttonous grimoire": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_GluttonousGrimoire.png",
-    "image_path": "Items/T3/Icon_T3_GluttonousGrimoire.png"
-  },
-  "tyrfing": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Tyrfing.png",
-    "image_path": "Items/T3/Icon_T3_Tyrfing.png"
-  },
-  "death metal": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DeathMetal.png",
-    "image_path": "Items/T3/Icon_T3_DeathMetal.png"
-  },
-  "the reaper": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TheReaper.png",
-    "image_path": "Items/T3/Icon_T3_TheReaper.png"
-  },
-  "ancient signet": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_AncientSignet.png",
-    "image_path": "Items/T3/Icon_T3_AncientSignet.png"
-  },
-  "spear of desolation": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SpearofDesolation.png",
-    "image_path": "Items/T3/Icon_T3_SpearofDesolation.png"
-  },
-  "avenging blade": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_AvengingBlade.png",
-    "image_path": "Items/T3/Icon_T3_AvengingBlade.png"
-  },
-  "the cosmic horror": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_StaffOfCosmicHorror.png",
-    "image_path": "Items/T3/Icon_T3_StaffOfCosmicHorror.png"
-  },
-  "arondight": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_Arondight.png",
-    "image_path": "Items/T3/Icons_T3_Arondight.png"
-  },
-  "hastened fatalis": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HastenedFatalis.png",
-    "image_path": "Items/T3/Icon_T3_HastenedFatalis.png"
-  },
-  "riptalon": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_Riptalon.png",
-    "image_path": "Items/T3/Icons_T3_Riptalon.png"
-  },
-  "tekko-kagi": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TekkoKagi.png",
-    "image_path": "Items/T3/Icon_T3_TekkoKagi.png"
-  },
-  "musashi's dual swords": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_MusashisDualSwords.png",
-    "image_path": "Items/T3/Icon_T3_MusashisDualSwords.png"
-  },
-  "doom orb": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DoomOrb.png",
-    "image_path": "Items/T3/Icon_T3_DoomOrb.png"
-  },
-  "jade scepter": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_JadeScepter.png",
-    "image_path": "Items/T3/Icon_T3_JadeScepter.png"
-  },
-  "pendulum blade": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_PendulumBlade.png",
-    "image_path": "Items/T3/Icon_T3_PendulumBlade.png"
-  },
-  "demon blade": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BanefulRapier.png",
-    "image_path": "Items/T3/Icon_T3_BanefulRapier.png"
-  },
-  "damaru": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Damaru.png",
-    "image_path": "Items/T3/Icon_T3_Damaru.png"
-  },
-  "omen drum": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Items_T3_OmenDrum.png",
-    "image_path": "Items/T3/Items_T3_OmenDrum.png"
-  },
-  "the crusher": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Crusher.png",
-    "image_path": "Items/T3/Icon_T3_Crusher.png"
-  },
-  "the world stone": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TheWorldStone.png",
-    "image_path": "Items/T3/Icon_T3_TheWorldStone.png"
-  },
-  "totem of death": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TotemOfDeath.png",
-    "image_path": "Items/T3/Icon_T3_TotemOfDeath.png"
-  },
-  "deathbringer": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Deathbringer.png",
-    "image_path": "Items/T3/Icon_T3_Deathbringer.png"
-  },
-  "staff of myrddin": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_StaffOfMyrddin.png",
-    "image_path": "Items/T3/Icon_T3_StaffOfMyrddin.png"
-  },
-  "soul reaver": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SoulDevourer.png",
-    "image_path": "Items/T3/Icon_T3_SoulDevourer.png"
-  },
-  "heartseeker": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Heartseeker.png",
-    "image_path": "Items/T3/Icon_T3_Heartseeker.png"
-  },
-  "rod of tahuti": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_EldritchOrb.png",
-    "image_path": "Items/T3/Icon_T3_EldritchOrb.png"
-  },
-  "obsidian shard": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BalorsEye.png",
-    "image_path": "Items/T3/Icon_T3_BalorsEye.png"
-  },
-  "titan's bane": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ObsidianMacuahuitl.png",
-    "image_path": "Items/T3/Icon_T3_ObsidianMacuahuitl.png"
-  },
-  "dreamer's idol": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DreamersIdol.png",
-    "image_path": "Items/T3/Icon_T3_DreamersIdol.png"
-  },
-  "avatar's parashu": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Parashu.png",
-    "image_path": "Items/T3/Icon_T3_Parashu.png"
-  },
-  "gauntlet of thebes": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_GauntletOfThebes.png",
-    "image_path": "Items/T3/Icon_T3_GauntletOfThebes.png"
-  },
-  "yogi's necklace": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_YogisNecklace.png",
-    "image_path": "Items/T3/Icon_T3_YogisNecklace.png"
-  },
-  "chandra's grace": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_ChandrasGrace.png",
-    "image_path": "Items/T3/Icons_T3_ChandrasGrace.png"
-  },
-  "spectral armor": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SpectralArmor.png",
-    "image_path": "Items/T3/Icon_T3_SpectralArmor.png"
-  },
-  "eye of providence": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_EyeOfProvidence.png",
-    "image_path": "Items/T3/Icon_T3_EyeOfProvidence.png"
-  },
-  "amanita charm": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_RestorativeAmanita.png",
-    "image_path": "Items/T3/Icon_T3_RestorativeAmanita.png"
-  },
-  "genji's guard": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_GenjisGuard.png",
-    "image_path": "Items/T3/Icon_T3_GenjisGuard.png"
-  },
-  "alchemist coat": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_AlchemistCoat.png",
-    "image_path": "Items/T3/Icon_T3_AlchemistCoat.png"
-  },
-  "erosion": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Erosion.png",
-    "image_path": "Items/T3/Icon_T3_Erosion.png"
-  },
-  "shield of the phoenix": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ShieldOfThePhoenix.png",
-    "image_path": "Items/T3/Icon_T3_ShieldOfThePhoenix.png"
-  },
-  "contagion": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Contagion.png",
-    "image_path": "Items/T3/Icon_T3_Contagion.png"
-  },
-  "breastplate of valor": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BreastplateOfValor.png",
-    "image_path": "Items/T3/Icon_T3_BreastplateOfValor.png"
-  },
-  "prophetic cloak": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Prophetic_Cloak.png",
-    "image_path": "Items/T3/Icon_T3_Prophetic_Cloak.png"
-  },
-  "screeching gargoyle": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ScreechingGargoyle.png",
-    "image_path": "Items/T3/Icon_T3_ScreechingGargoyle.png"
-  },
-  "phoenix feather": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_PhoenixAmulet.png",
-    "image_path": "Items/T3/Icon_T3_PhoenixAmulet.png"
-  },
-  "magi's cloak": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/magisshelter.png",
-    "image_path": "Items/T3/magisshelter.png"
-  },
-  "kinetic cuirass": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_KineticCuirass.png",
-    "image_path": "Items/T3/Icon_T3_KineticCuirass.png"
-  },
-  "berserker's shield": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_Berserker.png",
-    "image_path": "Items/T3/Icons_T3_Berserker.png"
-  },
-  "stampede": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Stampede.png",
-    "image_path": "Items/T3/Icon_T3_Stampede.png"
-  },
-  "gladiator's shield": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_LorgMor.png",
-    "image_path": "Items/T3/Icon_T3_LorgMor.png"
+    "image_path": "Items/AspectsInfluences/Icon_Starter_SandsOfTimeUpgrade.png",
+    "cost": 2150,
+    "upgraded_from": "sands of time"
+  },
+  "phantom shell": {
+    "category": "relic",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_Relic_PhantomShell.png",
+    "image_path": "Items/T3/Icon_Relic_PhantomShell.png",
+    "cost": 0
   },
   "pharaoh's curse": {
     "category": "item",
+    "is_t3": true,
+    "tier": 3,
     "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_PharaohsCurse.png",
-    "image_path": "Items/T3/Icon_T3_PharaohsCurse.png"
+    "image_path": "Items/T3/Icon_T3_PharaohsCurse.png",
+    "cost": 2450
   },
-  "umbral link": {
+  "phoenix feather": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_UmbralLink.png",
-    "image_path": "Items/T3/Icon_T3_UmbralLink.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_PhoenixAmulet.png",
+    "image_path": "Items/T3/Icon_T3_PhoenixAmulet.png",
+    "cost": 2350
   },
-  "shroud of vengeance": {
+  "plated metal": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_ShroudOfVengeance.png",
-    "image_path": "Items/T3/Icons_T3_ShroudOfVengeance.png"
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_PlatedArmor.png",
+    "image_path": "Items/T2/Icon_T2_PlatedArmor.png",
+    "cost": 900
   },
-  "ancile": {
+  "polynomicon": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_AncileShield.png",
-    "image_path": "Items/T3/Icon_T3_AncileShield.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Polynomicon.png",
+    "image_path": "Items/T3/Icon_T3_Polynomicon.png",
+    "cost": 2450
   },
-  "spirit robe": {
+  "prophetic cloak": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SpiritRobe.png",
-    "image_path": "Items/T3/Icon_T3_SpiritRobe.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Prophetic_Cloak.png",
+    "image_path": "Items/T3/Icon_T3_Prophetic_Cloak.png",
+    "cost": 2400
   },
-  "shogun's ofuda": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ShogunsOfuda.png",
-    "image_path": "Items/T3/Icon_T3_ShogunsOfuda.png"
+  "purification beads": {
+    "category": "relic",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/Utility/T_Icon_Utility_PurificationBeads.png",
+    "image_path": "Items/Utility/T_Icon_Utility_PurificationBeads.png",
+    "cost": 0
   },
-  "oni hunter's garb": {
+  "qin's blade": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_OniHuntersGarb.png",
-    "image_path": "Items/T3/Icons_T3_OniHuntersGarb.png"
-  },
-  "leviathan's hide": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_LevianthansHide.png",
-    "image_path": "Items/T3/Icon_T3_LevianthansHide.png"
-  },
-  "doublet of binding": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_DoubletOfBinding.png",
-    "image_path": "Items/T3/Icons_T3_DoubletOfBinding.png"
-  },
-  "hide of the nemean lion": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HideoftheNemeanLion.png",
-    "image_path": "Items/T3/Icon_T3_HideoftheNemeanLion.png"
-  },
-  "mystical mail": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_MysticalMail.png",
-    "image_path": "Items/T3/Icons_T3_MysticalMail.png"
-  },
-  "regrowth striders": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_RegrowthStriders.png",
-    "image_path": "Items/T3/Icon_T3_RegrowthStriders.png"
-  },
-  "stone of binding": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BindingsOfLyngvi.png",
-    "image_path": "Items/T3/Icon_T3_BindingsOfLyngvi.png"
-  },
-  "glorious pridwen": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Glorious_Pridwen.png",
-    "image_path": "Items/T3/Icon_T3_Glorious_Pridwen.png"
-  },
-  "void stone": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_VoidStone.png",
-    "image_path": "Items/T3/Icon_T3_VoidStone.png"
-  },
-  "stygian anchor": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_StygianAnchor.png",
-    "image_path": "Items/T3/Icons_T3_StygianAnchor.png"
-  },
-  "void shield": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_VoidShield.png",
-    "image_path": "Items/T3/Icon_T3_VoidShield.png"
-  },
-  "mantle of discord": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_MantleOfDiscord.png",
-    "image_path": "Items/T3/Icon_T3_MantleOfDiscord.png"
-  },
-  "freya's tears": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_FreyasTears.png",
-    "image_path": "Items/T3/Icon_T3_FreyasTears.png"
-  },
-  "wyrmskin hide": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_WyrmskinHide.png",
-    "image_path": "Items/T3/Icons_T3_WyrmskinHide.png"
-  },
-  "ragnarok's wake": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_RagnaroksWake.png",
-    "image_path": "Items/T3/Icons_RagnaroksWake.png"
-  },
-  "heartwood charm": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HeartwoodCHarm.png",
-    "image_path": "Items/T3/Icon_T3_HeartwoodCHarm.png"
-  },
-  "draconic scale": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_DraconicScales.png",
-    "image_path": "Items/T3/Icons_T3_DraconicScales.png"
-  },
-  "circe's hexstone": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_CircesHexstone.png",
-    "image_path": "Items/T3/Icon_T3_CircesHexstone.png"
-  },
-  "xibalban effigy": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_XibalbanEffigyNew.png",
-    "image_path": "Items/T3/Icons_T3_XibalbanEffigyNew.png"
-  },
-  "resolute mantle": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_ResoluteMantle.png",
-    "image_path": "Items/T3/Icons_T3_ResoluteMantle.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_QinsBlade.png",
+    "image_path": "Items/T3/Icon_T3_QinsBlade.png",
+    "cost": 2600
   },
   "radiant bulwark": {
     "category": "item",
+    "is_t3": true,
+    "tier": 3,
     "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_RadiantBulwark.png",
-    "image_path": "Items/T3/Icons_T3_RadiantBulwark.png"
+    "image_path": "Items/T3/Icons_T3_RadiantBulwark.png",
+    "cost": 2750
   },
-  "dwarven plate": {
+  "rage": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_DwarfForgedPlate_Physical.png",
-    "image_path": "Items/T3/Icon_T3_DwarfForgedPlate_Physical.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Rage.png",
+    "image_path": "Items/T3/Icon_T3_Rage.png",
+    "cost": 2350
   },
-  "hussar's wings": {
+  "ragnarok's wake": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HussarsWings.png",
-    "image_path": "Items/T3/Icon_T3_HussarsWings.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_RagnaroksWake.png",
+    "image_path": "Items/T3/Icons_RagnaroksWake.png",
+    "cost": 2600
   },
-  "rod of asclepius": {
+  "regrowth striders": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/DesignTemp/RodofAscelpius_T3.png",
-    "image_path": "Items/T3/DesignTemp/RodofAscelpius_T3.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_RegrowthStriders.png",
+    "image_path": "Items/T3/Icon_T3_RegrowthStriders.png",
+    "cost": 2550
   },
-  "scepter of dominion": {
+  "reliquary": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ScepterofDominion.png",
-    "image_path": "Items/T3/Icon_T3_ScepterofDominion.png"
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Reliquary.png",
+    "image_path": "Items/T1/Icon_T1_Reliquary.png",
+    "cost": 300
   },
-  "shield splitter": {
+  "resolute mantle": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/DesignTemp/shieldsplitter.png",
-    "image_path": "Items/T3/DesignTemp/shieldsplitter.png"
-  },
-  "lifebinder": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Lifebinder.png",
-    "image_path": "Items/T3/Icon_T3_Lifebinder.png"
-  },
-  "golden blade": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_GoldenBlade.png",
-    "image_path": "Items/T3/Icon_T3_GoldenBlade.png"
-  },
-  "gem of isolation": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_GemOfIsolation.png",
-    "image_path": "Items/T3/Icon_T3_GemOfIsolation.png"
-  },
-  "eye of the storm": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_EyeOfTheStorm.png",
-    "image_path": "Items/T3/Icon_T3_EyeOfTheStorm.png"
-  },
-  "helm of radiance": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HelmOfRadiance.png",
-    "image_path": "Items/T3/Icon_T3_HelmOfRadiance.png"
-  },
-  "brawler's beat stick": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BrawlersRuin.png",
-    "image_path": "Items/T3/Icon_T3_BrawlersRuin.png"
-  },
-  "runeforged hammer": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_RuneforgedHammer.png",
-    "image_path": "Items/T3/Icon_T3_RuneforgedHammer.png"
-  },
-  "eye of erebus": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_EyeOfErebus.png",
-    "image_path": "Items/T3/Icon_T3_EyeOfErebus.png"
-  },
-  "sanguine lash": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SanguineLash.png",
-    "image_path": "Items/T3/Icon_T3_SanguineLash.png"
-  },
-  "shifter's shield": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ShapeShifterShield.png",
-    "image_path": "Items/T3/Icon_T3_ShapeShifterShield.png"
-  },
-  "helm of darkness": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_HelmOfDarkness.png",
-    "image_path": "Items/T3/Icon_T3_HelmOfDarkness.png"
-  },
-  "triton's conch": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TritonsConch.png",
-    "image_path": "Items/T3/Icon_T3_TritonsConch.png"
-  },
-  "sphere of negation": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SphereOfNegation.png",
-    "image_path": "Items/T3/Icon_T3_SphereOfNegation.png"
-  },
-  "wish-granting pearl": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Wish-GrantingPearl.png",
-    "image_path": "Items/T3/Icon_T3_Wish-GrantingPearl.png"
-  },
-  "genie's lamp": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Gods/Aladdin/Abilities/t_Item_Aladdin_Lamp.png",
-    "image_path": "Gods/Aladdin/Abilities/t_Item_Aladdin_Lamp.png"
-  },
-  "masterwork mod": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Masterwork.png",
-    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Masterwork.png"
-  },
-  "thermal mod": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Thermal.png",
-    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Thermal.png"
-  },
-  "magic acorn": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/Ratatoskrs_Acorns/Acorn_T1_MagicAcorn.png",
-    "image_path": "Items/Ratatoskrs_Acorns/Acorn_T1_MagicAcorn.png"
-  },
-  "surplus mod": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Surplus.png",
-    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Surplus.png"
-  },
-  "seismic mod": {
-    "category": "item",
-    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Seismic.png",
-    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Seismic.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_ResoluteMantle.png",
+    "image_path": "Items/T3/Icons_T3_ResoluteMantle.png",
+    "cost": 2750
   },
   "resonator mod": {
     "category": "item",
+    "is_t3": false,
+    "tier": null,
     "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Resonator.png",
-    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Resonator.png"
+    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Resonator.png",
+    "cost": 0
   },
-  "dual mod": {
+  "ring": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Dual.png",
-    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Dual.png"
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Ring.png",
+    "image_path": "Items/T1/Icon_T1_Ring.png",
+    "cost": 400
   },
-  "efficiency mod": {
+  "ring of dispel": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Efficiency.png",
-    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Efficiency.png"
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_RingOfDispel.png",
+    "image_path": "Items/T2/Icon_T2_RingOfDispel.png",
+    "cost": 950
   },
-  "training grounds": {
+  "riptalon": {
     "category": "item",
-    "image_url": "https://wiki.smite2.com/images/thumb/GodSpecific_Hua_Mulan_Training_Grounds.png/30px-GodSpecific_Hua_Mulan_Training_Grounds.png?6fe61"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_Riptalon.png",
+    "image_path": "Items/T3/Icons_T3_Riptalon.png",
+    "cost": 2700
   },
-  "alternator mod": {
+  "rod of asclepius": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Alternater.png",
-    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Alternater.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/DesignTemp/RodofAscelpius_T3.png",
+    "image_path": "Items/T3/DesignTemp/RodofAscelpius_T3.png",
+    "cost": 2350
+  },
+  "rod of tahuti": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_EldritchOrb.png",
+    "image_path": "Items/T3/Icon_T3_EldritchOrb.png",
+    "cost": 3000
+  },
+  "rune": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Rune.png",
+    "image_path": "Items/T1/Icon_T1_Rune.png",
+    "cost": 300
+  },
+  "runeforged hammer": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_RuneforgedHammer.png",
+    "image_path": "Items/T3/Icon_T3_RuneforgedHammer.png",
+    "cost": 2550
+  },
+  "runic hide": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_RunicHide.png",
+    "image_path": "Items/T2/Icon_T2_RunicHide.png",
+    "cost": 850
+  },
+  "sabre": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Sabre.png",
+    "image_path": "Items/T1/Icon_T1_Sabre.png",
+    "cost": 550
+  },
+  "sage's ring": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_SagesRing.png",
+    "image_path": "Items/T2/Icon_T2_SagesRing.png",
+    "cost": 800
+  },
+  "sands of time": {
+    "category": "starter",
+    "is_starter_t1": true,
+    "is_starter_t2": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_SandsOfTime.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_SandsOfTime.png",
+    "cost": 650,
+    "upgrades": [
+      "pendulum of the ages"
+    ]
+  },
+  "sanguine lash": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SanguineLash.png",
+    "image_path": "Items/T3/Icon_T3_SanguineLash.png",
+    "cost": 2650
+  },
+  "sash": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Sash.png",
+    "image_path": "Items/T1/Icon_T1_Sash.png",
+    "cost": 300
+  },
+  "scepter of dominion": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ScepterofDominion.png",
+    "image_path": "Items/T3/Icon_T3_ScepterofDominion.png",
+    "cost": 2400
+  },
+  "screeching gargoyle": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ScreechingGargoyle.png",
+    "image_path": "Items/T3/Icon_T3_ScreechingGargoyle.png",
+    "cost": 2400
+  },
+  "scythe": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Scythe.png",
+    "image_path": "Items/T1/Icon_T1_Scythe.png",
+    "cost": 550
+  },
+  "seismic mod": {
+    "category": "item",
+    "is_t3": false,
+    "tier": null,
+    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Seismic.png",
+    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Seismic.png",
+    "cost": 0
+  },
+  "selflessness": {
+    "category": "starter",
+    "is_starter_t1": true,
+    "is_starter_t2": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_Selflessness.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_Selflessness.png",
+    "cost": 550,
+    "upgrades": [
+      "heroism"
+    ]
+  },
+  "sentry ward": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/Utility/Icon_Utility_SentryWard.png",
+    "image_path": "Items/Utility/Icon_Utility_SentryWard.png",
+    "cost": 120
+  },
+  "sharpshooter's arrow": {
+    "category": "starter",
+    "is_starter_t1": false,
+    "is_starter_t2": true,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Aspect_Ranger.png",
+    "image_path": "Items/AspectsInfluences/Icon_Aspect_Ranger.png",
+    "cost": 2150,
+    "upgraded_from": "gilded arrow"
+  },
+  "shell of rebuke": {
+    "category": "relic",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_Relic_ShellOfRebuke.png",
+    "image_path": "Items/T3/Icon_Relic_ShellOfRebuke.png",
+    "cost": 2500
+  },
+  "shield": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 1,
+    "image_url": "https://cdn.smitesource.com/Items/T1/Icon_T1_Shield.png",
+    "image_path": "Items/T1/Icon_T1_Shield.png",
+    "cost": 300
+  },
+  "shield of the phoenix": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ShieldOfThePhoenix.png",
+    "image_path": "Items/T3/Icon_T3_ShieldOfThePhoenix.png",
+    "cost": 2400
+  },
+  "shield splitter": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/DesignTemp/shieldsplitter.png",
+    "image_path": "Items/T3/DesignTemp/shieldsplitter.png",
+    "cost": 2400
+  },
+  "shifter's shield": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ShapeShifterShield.png",
+    "image_path": "Items/T3/Icon_T3_ShapeShifterShield.png",
+    "cost": 2750
+  },
+  "shogun's ofuda": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ShogunsOfuda.png",
+    "image_path": "Items/T3/Icon_T3_ShogunsOfuda.png",
+    "cost": 2500
   },
   "shrapnel mod": {
     "category": "item",
+    "is_t3": false,
+    "tier": null,
     "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Shrapnel.png",
-    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Shrapnel.png"
+    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Shrapnel.png",
+    "cost": 0
   },
-  "baron's brew": {
+  "shroud of vengeance": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Gods/BaronSamedi/Abilities/Icons_Baron_Passive.png",
-    "image_path": "Gods/BaronSamedi/Abilities/Icons_Baron_Passive.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_ShroudOfVengeance.png",
+    "image_path": "Items/T3/Icons_T3_ShroudOfVengeance.png",
+    "cost": 2500
   },
-  "lively acorn": {
+  "silverbranch bow": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/Ratatoskrs_Acorns/Acorn_T2_LivelyAcorn.png",
-    "image_path": "Items/Ratatoskrs_Acorns/Acorn_T2_LivelyAcorn.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SilverbranchBow.png",
+    "image_path": "Items/T3/Icon_T3_SilverbranchBow.png",
+    "cost": 2700
   },
-  "ashwhorl acorn": {
+  "skeggox": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/Ratatoskrs_Acorns/Acorn_T3_Thickbark.png",
-    "image_path": "Items/Ratatoskrs_Acorns/Acorn_T3_Thickbark.png"
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_Skeggox.png",
+    "image_path": "Items/T2/Icon_T2_Skeggox.png",
+    "cost": 1000
   },
-  "briskberry acorn": {
+  "soul gem": {
     "category": "item",
-    "image_url": "https://cdn.smitesource.com/Items/Ratatoskrs_Acorns/Acorn_T3_Bristlebush.png",
-    "image_path": "Items/Ratatoskrs_Acorns/Acorn_T3_Bristlebush.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_SoulGem.png",
+    "image_path": "Items/T3/Icons_T3_SoulGem.png",
+    "cost": 2500
+  },
+  "soul locket": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BaguaMirror.png",
+    "image_path": "Items/T3/Icon_T3_BaguaMirror.png",
+    "cost": 2450
+  },
+  "soul reaver": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SoulDevourer.png",
+    "image_path": "Items/T3/Icon_T3_SoulDevourer.png",
+    "cost": 2950
+  },
+  "soul reliquary": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_SoulReliquary.png",
+    "image_path": "Items/T2/Icon_T2_SoulReliquary.png",
+    "cost": 900
+  },
+  "spear of desolation": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SpearofDesolation.png",
+    "image_path": "Items/T3/Icon_T3_SpearofDesolation.png",
+    "cost": 2650
+  },
+  "spear of the magus": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_SpearoftheMagus.png",
+    "image_path": "Items/T3/Icons_T3_SpearoftheMagus.png",
+    "cost": 2700
+  },
+  "spectral armor": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SpectralArmor.png",
+    "image_path": "Items/T3/Icon_T3_SpectralArmor.png",
+    "cost": 2300
+  },
+  "sphere of negation": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SphereOfNegation.png",
+    "image_path": "Items/T3/Icon_T3_SphereOfNegation.png",
+    "cost": 2750
+  },
+  "spirit robe": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SpiritRobe.png",
+    "image_path": "Items/T3/Icon_T3_SpiritRobe.png",
+    "cost": 2500
+  },
+  "staff of myrddin": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_StaffOfMyrddin.png",
+    "image_path": "Items/T3/Icon_T3_StaffOfMyrddin.png",
+    "cost": 2900
+  },
+  "stalwart sigil": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_Sigil.png",
+    "image_path": "Items/T2/Icon_T2_Sigil.png",
+    "cost": 1150
+  },
+  "stampede": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Stampede.png",
+    "image_path": "Items/T3/Icon_T3_Stampede.png",
+    "cost": 2400
+  },
+  "stone of binding": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BindingsOfLyngvi.png",
+    "image_path": "Items/T3/Icon_T3_BindingsOfLyngvi.png",
+    "cost": 2550
+  },
+  "stygian anchor": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_StygianAnchor.png",
+    "image_path": "Items/T3/Icons_T3_StygianAnchor.png",
+    "cost": 2550
+  },
+  "sun beam bow": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_DesignTemp_T3_NewSunBeamBow.png",
+    "image_path": "Items/T3/Icons_DesignTemp_T3_NewSunBeamBow.png",
+    "cost": 2400
+  },
+  "sundering arc": {
+    "category": "relic",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icons_Influences_Sunder.png",
+    "image_path": "Items/AspectsInfluences/Icons_Influences_Sunder.png",
+    "cost": 0
+  },
+  "sundering axe": {
+    "category": "starter",
+    "is_starter_t1": false,
+    "is_starter_t2": true,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_SunderingAxeUpgrade.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_SunderingAxeUpgrade.png",
+    "cost": 2150,
+    "upgraded_from": "warrior's axe"
+  },
+  "sundering echo": {
+    "category": "relic",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icons_Influences_SunderingEcho.png",
+    "image_path": "Items/AspectsInfluences/Icons_Influences_SunderingEcho.png",
+    "cost": 2500
+  },
+  "surplus mod": {
+    "category": "item",
+    "is_t3": false,
+    "tier": null,
+    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Surplus.png",
+    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Surplus.png",
+    "cost": 0
+  },
+  "survivor's sash": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_SurvivorsSash.png",
+    "image_path": "Items/T2/Icon_T2_SurvivorsSash.png",
+    "cost": 1000
+  },
+  "talisman of purification": {
+    "category": "relic",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TalismanOfPurification.png",
+    "image_path": "Items/T3/Icon_T3_TalismanOfPurification.png",
+    "cost": 2500
+  },
+  "tekko-kagi": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TekkoKagi.png",
+    "image_path": "Items/T3/Icon_T3_TekkoKagi.png",
+    "cost": 2650
+  },
+  "the cosmic horror": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_StaffOfCosmicHorror.png",
+    "image_path": "Items/T3/Icon_T3_StaffOfCosmicHorror.png",
+    "cost": 2650
+  },
+  "the crusher": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Crusher.png",
+    "image_path": "Items/T3/Icon_T3_Crusher.png",
+    "cost": 2750
+  },
+  "the executioner": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TheExecutioner.png",
+    "image_path": "Items/T3/Icon_T3_TheExecutioner.png",
+    "cost": 2550
+  },
+  "the reaper": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TheReaper.png",
+    "image_path": "Items/T3/Icon_T3_TheReaper.png",
+    "cost": 2600
+  },
+  "the world stone": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TheWorldStone.png",
+    "image_path": "Items/T3/Icon_T3_TheWorldStone.png",
+    "cost": 2800
+  },
+  "thermal mod": {
+    "category": "item",
+    "is_t3": false,
+    "tier": null,
+    "image_url": "https://cdn.smitesource.com/Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Thermal.png",
+    "image_path": "Gods/Vulcan/Abilities/Items/t_Item_Vulcan_Thermal.png",
+    "cost": 0
   },
   "thistlethorn acorn": {
     "category": "item",
+    "is_t3": true,
+    "tier": 3,
     "image_url": "https://cdn.smitesource.com/Items/Ratatoskrs_Acorns/Acorn_T3_Thistlethorn.png",
-    "image_path": "Items/Ratatoskrs_Acorns/Acorn_T3_Thistlethorn.png"
+    "image_path": "Items/Ratatoskrs_Acorns/Acorn_T3_Thistlethorn.png",
+    "cost": 2000
   },
-  "smite 2 wiki": {
+  "time-lock aegis": {
+    "category": "relic",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_Relic_TimeLockAegis.png",
+    "image_path": "Items/T3/Icon_Relic_TimeLockAegis.png",
+    "cost": 2500
+  },
+  "titan's bane": {
     "category": "item",
-    "image_url": null
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_ObsidianMacuahuitl.png",
+    "image_path": "Items/T3/Icon_T3_ObsidianMacuahuitl.png",
+    "cost": 2850
   },
-  "about the game": {
+  "totem of death": {
     "category": "item",
-    "image_url": null
-  },
-  "gods": {
-    "category": "item",
-    "image_url": null
-  },
-  "items": {
-    "category": "item",
-    "image_url": null
-  },
-  "game modes": {
-    "category": "item",
-    "image_url": null
-  },
-  "patch notes": {
-    "category": "item",
-    "image_url": null
-  },
-  "https://wiki.smite2.com/w/items?oldid=619136": {
-    "category": "item",
-    "image_url": null
-  },
-  "categories": {
-    "category": "item",
-    "image_url": null
-  },
-  "smite 2": {
-    "category": "item",
-    "image_url": null
-  },
-  "dominance": {
-    "category": "tier3",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Dominance.png",
-    "image_path": "Items/T3/Icon_T3_Dominance.png"
-  },
-  "ethereal staff": {
-    "category": "tier3",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_EtherealStaff.png",
-    "image_path": "Items/T3/Icon_T3_EtherealStaff.png"
-  },
-  "lotus sickle": {
-    "category": "tier3",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_LotusSickle.png",
-    "image_path": "Items/T3/Icon_T3_LotusSickle.png"
-  },
-  "meditation": {
-    "category": "consumable",
-    "image_url": "https://cdn.smitesource.com/Items/Utility/Icon_Utility_Meditation.png",
-    "image_path": "Items/Utility/Icon_Utility_Meditation.png"
-  },
-  "midgardian mail": {
-    "category": "tier3",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_MidgardianMail.png",
-    "image_path": "Items/T3/Icons_T3_MidgardianMail.png"
-  },
-  "silverbranch bow": {
-    "category": "tier3",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_SilverbranchBow.png",
-    "image_path": "Items/T3/Icon_T3_SilverbranchBow.png"
-  },
-  "soul locket": {
-    "category": "tier3",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_BaguaMirror.png",
-    "image_path": "Items/T3/Icon_T3_BaguaMirror.png"
-  },
-  "spear of the magus": {
-    "category": "tier3",
-    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_SpearoftheMagus.png",
-    "image_path": "Items/T3/Icons_T3_SpearoftheMagus.png"
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TotemOfDeath.png",
+    "image_path": "Items/T3/Icon_T3_TotemOfDeath.png",
+    "cost": 2800
   },
   "toxic blade": {
-    "category": "tier3",
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
     "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_ToxicBlade.png",
-    "image_path": "Items/T3/Icons_T3_ToxicBlade.png"
+    "image_path": "Items/T3/Icons_T3_ToxicBlade.png",
+    "cost": 2700
+  },
+  "transcendence": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Transcendence.png",
+    "image_path": "Items/T3/Icon_T3_Transcendence.png",
+    "cost": 2400
+  },
+  "triton's conch": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TritonsConch.png",
+    "image_path": "Items/T3/Icon_T3_TritonsConch.png",
+    "cost": 2700
+  },
+  "typhon's heart": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_TyphonsHeart.png",
+    "image_path": "Items/T3/Icon_T3_TyphonsHeart.png",
+    "cost": 2600
+  },
+  "tyrfing": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Tyrfing.png",
+    "image_path": "Items/T3/Icon_T3_Tyrfing.png",
+    "cost": 2400
+  },
+  "umbral link": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_UmbralLink.png",
+    "image_path": "Items/T3/Icon_T3_UmbralLink.png",
+    "cost": 2500
+  },
+  "vampiric shroud": {
+    "category": "starter",
+    "is_starter_t1": true,
+    "is_starter_t2": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_VampiricCloak.png",
+    "image_path": "Items/AspectsInfluences/Icon_VampiricCloak.png",
+    "cost": 600,
+    "upgrades": [
+      "blood-soaked shroud"
+    ]
+  },
+  "veve charm": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_VeveCharm.png",
+    "image_path": "Items/T2/Icon_T2_VeveCharm.png",
+    "cost": 800
+  },
+  "vision ward": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/Utility/Icon_Utility_Ward.png",
+    "image_path": "Items/Utility/Icon_Utility_Ward.png",
+    "cost": 50
+  },
+  "vital amplifier": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_VitalAmplifier.png",
+    "image_path": "Items/T3/Icon_T3_VitalAmplifier.png",
+    "cost": 2500
+  },
+  "void shard": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_VoidShard.png",
+    "image_path": "Items/T2/Icon_T2_VoidShard.png",
+    "cost": 900
+  },
+  "void shield": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_VoidShield.png",
+    "image_path": "Items/T3/Icon_T3_VoidShield.png",
+    "cost": 2550
+  },
+  "void stone": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_VoidStone.png",
+    "image_path": "Items/T3/Icon_T3_VoidStone.png",
+    "cost": 2550
+  },
+  "war banner": {
+    "category": "starter",
+    "is_starter_t1": false,
+    "is_starter_t2": true,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_WarBanner.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_WarBanner.png",
+    "cost": 1850,
+    "upgraded_from": "war flag"
+  },
+  "war flag": {
+    "category": "starter",
+    "is_starter_t1": true,
+    "is_starter_t2": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Starter_WarFlag.png",
+    "image_path": "Items/AspectsInfluences/Icon_Starter_WarFlag.png",
+    "cost": 600,
+    "upgrades": [
+      "war banner"
+    ]
+  },
+  "warding chalice": {
+    "category": "consumable",
+    "is_t3": false,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_Container_ChaliceoftheOracle.png",
+    "image_path": "Items/T3/Icons_T3_Container_ChaliceoftheOracle.png",
+    "cost": 400
+  },
+  "warrior's axe": {
+    "category": "starter",
+    "is_starter_t1": true,
+    "is_starter_t2": false,
+    "image_url": "https://cdn.smitesource.com/Items/AspectsInfluences/Icon_Aspect_Barbarian.png",
+    "image_path": "Items/AspectsInfluences/Icon_Aspect_Barbarian.png",
+    "cost": 650,
+    "upgrades": [
+      "sundering axe"
+    ]
+  },
+  "wish-granting pearl": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_Wish-GrantingPearl.png",
+    "image_path": "Items/T3/Icon_T3_Wish-GrantingPearl.png",
+    "cost": 3550
+  },
+  "wyrmskin hide": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_WyrmskinHide.png",
+    "image_path": "Items/T3/Icons_T3_WyrmskinHide.png",
+    "cost": 2600
+  },
+  "xibalban effigy": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icons_T3_XibalbanEffigyNew.png",
+    "image_path": "Items/T3/Icons_T3_XibalbanEffigyNew.png",
+    "cost": 2750
+  },
+  "yogi's necklace": {
+    "category": "item",
+    "is_t3": true,
+    "tier": 3,
+    "image_url": "https://cdn.smitesource.com/Items/T3/Icon_T3_YogisNecklace.png",
+    "image_path": "Items/T3/Icon_T3_YogisNecklace.png",
+    "cost": 2250
+  },
+  "zither": {
+    "category": "item",
+    "is_t3": false,
+    "tier": 2,
+    "image_url": "https://cdn.smitesource.com/Items/T2/Icon_T2_Zither.png",
+    "image_path": "Items/T2/Icon_T2_Zither.png",
+    "cost": 1100
   }
 }

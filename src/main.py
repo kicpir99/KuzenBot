@@ -223,6 +223,40 @@ class DetailsFetchWorker(QThread):
                 print(f"❌ [API Error] Failed to fetch details: {e}")
                 self.details_ready.emit(self.build_obj)
 
+class ItemsSyncWorker(QThread):
+    """Synchronizes item database from the API to %LOCALAPPDATA% cache (24h TTL)."""
+    items_ready = pyqtSignal(dict)
+    finished = pyqtSignal()
+    CACHE_TTL = 86400
+
+    def __init__(self, force: bool = False):
+        super().__init__()
+        self.force = force
+
+    def run(self):
+        try:
+            cache_dir = os.path.join(get_appdata_dir(), "cache")
+            os.makedirs(cache_dir, exist_ok=True)
+            cache_path = os.path.join(cache_dir, "items.json")
+
+            if not self.force and os.path.exists(cache_path):
+                if (time.time() - os.path.getmtime(cache_path)) < self.CACHE_TTL:
+                    return
+
+            resp = requests.get(f"{API_BASE_URL}/items", timeout=10)
+            if resp.status_code == 200:
+                data = resp.json()
+                if isinstance(data, dict) and len(data) > 50:
+                    tmp_path = cache_path + ".tmp"
+                    with open(tmp_path, "w", encoding="utf-8") as f:
+                        json.dump(data, f, ensure_ascii=False)
+                    os.replace(tmp_path, cache_path)
+                    self.items_ready.emit(data)
+        except Exception as e:
+            print(f"⚠️ [ItemsSync] Failed to sync items DB: {e}")
+        finally:
+            self.finished.emit()
+
 class PortraitFetchWorker(QThread):
     """Fetches missing god portraits in the background using ImageManager."""
     finished = pyqtSignal()
@@ -505,6 +539,12 @@ class SmiteController(QObject):
         self.hotkey_listener.start()
         self.process_monitor.start()
         self.updater.start()
+
+        self.items_sync_worker = ItemsSyncWorker()
+        self._active_threads.add(self.items_sync_worker)
+        self.items_sync_worker.items_ready.connect(self.overlay.reload_item_db)
+        self.items_sync_worker.finished.connect(self._on_thread_finished)
+        self.items_sync_worker.start()
         
         from PyQt6.QtCore import QTimer
         self.sig_timer = QTimer()

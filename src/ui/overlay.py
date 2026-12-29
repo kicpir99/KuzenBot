@@ -86,16 +86,22 @@ class SmiteOverlay(QMainWindow):
         self._failed_icons = set()
         self._pending_icon_waiters = {}
 
-        # Wczytujemy bazę przedmiotów do wykrywania usuniętych przedmiotów
+        # Wczytujemy bazę przedmiotów (najpierw świeży cache z %LOCALAPPDATA%, potem seed z assets/)
         self.item_db = {}
         import json
-        items_path = resource_path("assets", "items.json")
-        if os.path.exists(items_path):
-            try:
-                with open(items_path, "r", encoding="utf-8") as f:
-                    self.item_db = json.load(f)
-            except Exception:
-                pass
+        appdata = os.environ.get('LOCALAPPDATA', os.path.expanduser('~'))
+        cache_items_path = os.path.join(appdata, "KuzenBot", "cache", "items.json")
+        bundled_items_path = resource_path("assets", "items.json")
+        for items_path in (cache_items_path, bundled_items_path):
+            if os.path.exists(items_path):
+                try:
+                    with open(items_path, "r", encoding="utf-8") as f:
+                        loaded_db = json.load(f)
+                    if isinstance(loaded_db, dict) and loaded_db:
+                        self.item_db = loaded_db
+                        break
+                except Exception:
+                    pass
 
 
         self._setup_window()
@@ -1471,6 +1477,13 @@ class SmiteOverlay(QMainWindow):
                 continue
 
         return ""
+
+    def reload_item_db(self, new_db: dict):
+        """Updates in-memory item_db after background sync from API."""
+        if isinstance(new_db, dict) and len(new_db) > 50:
+            self.item_db = new_db
+            if hasattr(self, '_failed_icons'):
+                self._failed_icons.clear()
 
     def _apply_icon_opacity(self, icon):
         from PyQt6.QtWidgets import QGraphicsOpacityEffect
