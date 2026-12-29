@@ -73,6 +73,7 @@ class GameScanner(QThread):
                 "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             }
             slug_to_name = {}
+            name_to_icon = {}
             r = requests.get('https://smitesource.com/builds', headers=headers, timeout=10)
             m = re.search(r'\\"initialGods\\":(\[\{.+?\}\])(?:,\\"|\})', r.text)
             if m:
@@ -83,6 +84,9 @@ class GameScanner(QThread):
                     n = g.get("name")
                     if s and n:
                         slug_to_name[s] = n
+                        icon_path = g.get("smallIconPath")
+                        if icon_path:
+                            name_to_icon[n] = icon_path
             else:
                 r_gods = requests.get('https://smitesource.com/gods', headers=headers, timeout=10)
                 slugs = sorted(set(re.findall(r'"slug":"([a-z0-9-]+)"', r_gods.text)))
@@ -107,6 +111,7 @@ class GameScanner(QThread):
                 json.dump({
                     "slug_to_name": slug_to_name,
                     "name_to_slug": {name: slug for slug, name in slug_to_name.items()},
+                    "name_to_icon": name_to_icon,
                     "cached_at": time.time(),
                     "new_gods": new_gods,
                 }, f, indent=2, ensure_ascii=False)

@@ -1,3 +1,4 @@
+import json
 import os
 import requests
 import sys
@@ -8,8 +9,11 @@ class ImageManager:
         appdata = os.environ.get('LOCALAPPDATA', os.path.expanduser('~'))
         self.gods_dir = os.path.join(appdata, "KuzenBot", "gods")
         os.makedirs(self.gods_dir, exist_ok=True)
+        self.cache_gods_db_path = os.path.join(appdata, "KuzenBot", "cache", "gods_db.json")
+        self.bundled_gods_db_path = resource_path("assets", "gods_db.json")
+        self.icon_path_map = self._load_icon_paths()
         
-        # Mapa unikalnych nazw w CDN SmiteSource dla niespójnych bogów
+        # Mapa unikalnych nazw w CDN SmiteSource dla niespójnych bogów (fallback)
         self.special_gods_map = {
             "Da Ji": "Daji",
             "Princess Bari": "Bari",
@@ -21,9 +25,23 @@ class ImageManager:
             "Ne Zha": "Ne_Zha",
             "Zhong Kui": "Zhong_Kui",
             "Ah Muzen Cab": "Ah_Muzen_Cab",
-            "Maman Brigitte": "Maman_Brigitte"
             # Morgan Le Fay i The Morrigan usunięte!
         }
+
+    def _load_icon_paths(self) -> dict:
+        """Loads exact CDN smallIconPath mappings from gods_db.json (cache overrides bundled)."""
+        icon_map = {}
+        for db_path in (self.bundled_gods_db_path, self.cache_gods_db_path):
+            if os.path.exists(db_path):
+                try:
+                    with open(db_path, "r", encoding="utf-8") as f:
+                        data = json.load(f)
+                    for name, icon_path in data.get("name_to_icon", {}).items():
+                        if name and icon_path:
+                            icon_map[name.lower().strip()] = icon_path
+                except Exception as e:
+                    print(f"[ImageManager] Błąd odczytu mapy ikon z {db_path}: {e}")
+        return icon_map
 
     def get_god_portrait_path(self, god_name: str, download_if_missing: bool = False) -> str:
         """
@@ -50,8 +68,12 @@ class ImageManager:
             return ""
             
         # 3. Jeśli pliku nie ma nigdzie, pobieramy z CDN SmiteSource
-        url_name = self.special_gods_map.get(god_name, god_name.replace(" ", "").replace("'", ""))
-        url = f"https://cdn.smitesource.com/cdn-cgi/image/width=256,format=auto,quality=75/Gods/{url_name}/Default/t_GodPortrait_{url_name}.png"
+        icon_path = self.icon_path_map.get(god_name.lower().strip())
+        if icon_path:
+            url = f"https://cdn.smitesource.com/cdn-cgi/image/width=256,format=auto,quality=75/{icon_path.lstrip('/')}"
+        else:
+            url_name = self.special_gods_map.get(god_name, god_name.replace(" ", "").replace("'", ""))
+            url = f"https://cdn.smitesource.com/cdn-cgi/image/width=256,format=auto,quality=75/Gods/{url_name}/Default/t_GodPortrait_{url_name}.png"
         
         try:
             print(f"[ImageManager] Pobieranie brakującego portretu boga: {god_name} -> {url}")
