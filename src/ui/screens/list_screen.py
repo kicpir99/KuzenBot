@@ -221,7 +221,6 @@ class ListScreen(QWidget):
             # Gdy aplikacja odświeża układ i nie poda nazwy, używamy tej zapisanej
             god_name = getattr(self, '_current_god_name', "")
 
-        print(f"[DEBUG] populate: current_patch={current_patch}")
         if current_patch and current_patch.lower() != "unknown":
             self.current_patch = current_patch
         elif not self.current_patch:
