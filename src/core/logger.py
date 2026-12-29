@@ -59,7 +59,7 @@ class StreamToLogger:
     def flush(self):
         try:
             self.stream.flush()
-        except:
+        except Exception:
             pass
 
 def setup_logging():

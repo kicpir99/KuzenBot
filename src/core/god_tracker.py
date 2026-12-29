@@ -13,7 +13,7 @@ class GodTracker:
             try:
                 with open(tracker_path, "r", encoding="utf-8") as f:
                     tracker = json.load(f)
-            except: pass
+            except Exception: pass
 
         now = time.time()
         # Dodaj nowych do trackera

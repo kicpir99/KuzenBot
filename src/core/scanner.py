@@ -20,7 +20,11 @@ class GameScanner(QThread):
         local_appdata = os.getenv('LOCALAPPDATA')
         self.log_path = os.path.join(local_appdata, "SMITE2Alpha", "Saved", "Logs", "Hemingway.log")
         self.running = True
-        self.gods_db_path = resource_path("assets", "gods_db.json")
+        self.bundled_gods_db_path = resource_path("assets", "gods_db.json")
+        self.gods_db_path = os.path.join(
+            os.environ.get('LOCALAPPDATA', os.path.expanduser('~')),
+            "KuzenBot", "cache", "gods_db.json"
+        )
         self.aliases_path = resource_path("assets", "god_aliases.json")
         
         self.english_gods, self.new_gods = self._load_gods_db()
@@ -43,19 +47,21 @@ class GameScanner(QThread):
 
     def _load_gods_db(self):
         old_names = []
-        if os.path.exists(self.gods_db_path):
-            try:
-                with open(self.gods_db_path, "r", encoding="utf-8") as f:
-                    data = json.load(f)
-                old_names = list(data.get("name_to_slug", {}).keys())
-                cached_at = data.get("cached_at", 0)
-                if old_names and (time.time() - cached_at) < self.GODS_CACHE_TTL:
-                    logger.info(f"[Scanner] Zaladowano {len(old_names)} bogow z cache.")
-                    new_gods = data.get("new_gods", [])
-                    return old_names, new_gods
-                logger.info("[Scanner] Cache wygasl, pobieram swieza liste...")
-            except Exception as e:
-                logger.warning(f"[Scanner] Blad odczytu cache ({e}), pobieram od nowa...")
+        for db_path in (self.gods_db_path, self.bundled_gods_db_path):
+            if os.path.exists(db_path):
+                try:
+                    with open(db_path, "r", encoding="utf-8") as f:
+                        data = json.load(f)
+                    old_names = list(data.get("name_to_slug", {}).keys())
+                    cached_at = data.get("cached_at", 0)
+                    if old_names and (time.time() - cached_at) < self.GODS_CACHE_TTL:
+                        logger.info(f"[Scanner] Zaladowano {len(old_names)} bogow z cache ({db_path}).")
+                        new_gods = data.get("new_gods", [])
+                        return old_names, new_gods
+                    logger.info(f"[Scanner] Cache wygasl ({db_path}), pobieram swieza liste...")
+                    break
+                except Exception as e:
+                    logger.warning(f"[Scanner] Blad odczytu cache ({db_path}: {e}), sprawdzam dalej...")
         return self._fetch_gods_from_smitesource(old_names)
 
     def _fetch_gods_from_smitesource(self, old_names=None):
@@ -96,7 +102,7 @@ class GameScanner(QThread):
             old_set = set(n.lower() for n in old_names) | {"princess bari", "hua mulan"}
             new_gods = [n for n in names if n.lower() not in old_set]
             
-            os.makedirs("assets", exist_ok=True)
+            os.makedirs(os.path.dirname(self.gods_db_path), exist_ok=True)
             with open(self.gods_db_path, "w", encoding="utf-8") as f:
                 json.dump({
                     "slug_to_name": slug_to_name,

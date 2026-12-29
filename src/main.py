@@ -254,9 +254,9 @@ class ProcessMonitorWorker(QThread):
         
         while self.running:
             found = False
-            for p in psutil.process_iter():
+            for p in psutil.process_iter(['name']):
                 try:
-                    if self.target_process in p.name().lower():
+                    if self.target_process in (p.info.get('name') or '').lower():
                         found = True
                         break
                 except Exception:
@@ -280,6 +280,11 @@ class ProcessMonitorWorker(QThread):
 class UpdateCheckerWorker(QThread):
     """Asynchronously checks for new versions on GitHub."""
     update_available = pyqtSignal(str, str)
+    TRUSTED_URL_PREFIX = "https://github.com/kicpir99/KuzenBot/releases/download/"
+
+    def __init__(self):
+        super().__init__()
+        self.expected_sha256 = ""
 
     def run(self):
         url = "https://raw.githubusercontent.com/kicpir99/KuzenBot/main/version.json"
@@ -290,8 +295,13 @@ class UpdateCheckerWorker(QThread):
                 data = json.loads(response.read().decode('utf-8'))
                 
                 latest_version = data.get("version", "1.0.0")
-                download_url = data.get("url", "https://github.com/kicpir99/KuzenBot/releases")
+                download_url = data.get("url", "")
+                self.expected_sha256 = str(data.get("sha256", "")).strip().lower()
                 
+                if not download_url.startswith(self.TRUSTED_URL_PREFIX):
+                    print(f"⚠️ [Updater] Odrzucono niezaufany URL aktualizacji: {download_url}")
+                    return
+
                 curr_parts = [int(x) for x in CURRENT_VERSION.split(".")]
                 latest_parts = [int(x) for x in latest_version.split(".")]
                 
@@ -302,19 +312,25 @@ class UpdateCheckerWorker(QThread):
             print(f"⚠️ [Updater] Failed to check for updates: {e}")
 
 class UpdateDownloaderWorker(QThread):
-    """Downloads the installer in the background and runs it silently."""
+    """Downloads the installer in the background and verifies its origin/checksum."""
     progress = pyqtSignal(int)
     finished = pyqtSignal(str)
     error = pyqtSignal(str)
+    TRUSTED_URL_PREFIX = "https://github.com/kicpir99/KuzenBot/releases/download/"
 
-    def __init__(self, download_url):
+    def __init__(self, download_url, expected_sha256=""):
         super().__init__()
         self.download_url = download_url
+        self.expected_sha256 = (expected_sha256 or "").strip().lower()
 
     def run(self):
+        installer_path = ""
         try:
+            if not self.download_url.startswith(self.TRUSTED_URL_PREFIX):
+                raise ValueError(f"Untrusted update URL: {self.download_url}")
+
             temp_dir = tempfile.gettempdir()
-            import time
+            import time, hashlib
             installer_name = f"KuzenBot_Update_{int(time.time())}.exe"
             installer_path = os.path.join(temp_dir, installer_name)
             
@@ -325,8 +341,27 @@ class UpdateDownloaderWorker(QThread):
 
             print(f"📥 [Updater] Downloading update from: {self.download_url}")
             urllib.request.urlretrieve(self.download_url, installer_path, reporthook=report_hook)
+
+            if self.expected_sha256:
+                h = hashlib.sha256()
+                with open(installer_path, "rb") as f:
+                    for chunk in iter(lambda: f.read(65536), b""):
+                        h.update(chunk)
+                actual = h.hexdigest().lower()
+                if actual != self.expected_sha256:
+                    try:
+                        os.remove(installer_path)
+                    except OSError:
+                        pass
+                    raise ValueError(f"SHA-256 mismatch (expected {self.expected_sha256}, got {actual})")
+
             self.finished.emit(installer_path)
         except Exception as e:
+            if installer_path and os.path.exists(installer_path):
+                try:
+                    os.remove(installer_path)
+                except OSError:
+                    pass
             self.error.emit(str(e))
 
 class SmiteController(QObject):
@@ -367,7 +402,6 @@ class SmiteController(QObject):
         self.data_cache = {"builds": None, "stats": None}
         self.last_fetched_source = "builds"
         self.mode = "MANUAL"
-        self._config = self._load_config()
         self.build_source = self._resolve_build_source()
         self.hotkey_listener = HotkeyListener()
         self._current_monitor_id = self._config.get("monitor_id", 0)
@@ -1354,7 +1388,8 @@ class SmiteController(QObject):
         if hasattr(self.overlay, 'btn_update'):
             self.overlay.btn_update.setText(_t("update_connecting"))
 
-        self.update_downloader = UpdateDownloaderWorker(url)
+        expected_sha256 = getattr(getattr(self, 'updater', None), 'expected_sha256', '')
+        self.update_downloader = UpdateDownloaderWorker(url, expected_sha256=expected_sha256)
         self.update_downloader.progress.connect(self._on_update_progress)
         self.update_downloader.finished.connect(self._on_update_downloaded)
         

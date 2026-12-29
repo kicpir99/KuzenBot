@@ -94,7 +94,7 @@ class SmiteOverlay(QMainWindow):
             try:
                 with open(items_path, "r", encoding="utf-8") as f:
                     self.item_db = json.load(f)
-            except:
+            except Exception:
                 pass
 
 
